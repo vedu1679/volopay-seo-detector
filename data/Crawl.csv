@@ -1,0 +1,19 @@
+url,status,indexable,canonical,title,H1,word_count,internal_inlinks,crawl_depth,last_updated,schema,LCP_mobile_s,INP_mobile_ms
+/corporate-cards/,200,Yes,/corporate-cards/,Corporate Cards for Modern Businesses | Volopay,Corporate cards built for control,1080,7,3,2024-02-12,"Organization,Breadcrumb",3.1,320
+/business-credit-cards/,200,Yes,/business-credit-cards/,Business Credit Cards for Companies | Volopay,Business credit cards for growing companies,760,5,4,2024-06-03,Breadcrumb,2.8,240
+/expense-management/,200,Yes,/expense-management/,Expense Management Software | Volopay,Expense management without the busywork,1640,31,2,2026-05-10,"SoftwareApplication,FAQ,Breadcrumb",2.2,170
+/accounts-payable-automation/,200,Yes,/accounts-payable-automation/,Accounts Payable Automation Software | Volopay,Automate accounts payable end to end,1580,26,2,2026-04-22,"SoftwareApplication,FAQ,Breadcrumb",2.4,185
+/virtual-cards/,200,Yes,/virtual-cards/,Virtual Cards for Business | Volopay,Issue virtual cards in seconds,890,13,3,2025-01-18,Breadcrumb,2.6,210
+/spend-management/,200,Yes,/spend-management/,Spend Management Software | Volopay,One platform for company spend,1020,11,3,2025-03-14,"Organization,Breadcrumb",2.9,260
+/pricing/,200,Yes,/pricing/,Volopay Pricing,Plans built for modern finance teams,620,42,1,2026-06-02,"Product,Breadcrumb",1.9,140
+/us/corporate-cards/,200,No,/corporate-cards/,Corporate Cards for US Businesses | Volopay,Corporate cards for US businesses,640,2,5,2025-08-21,Breadcrumb,3.4,350
+/blog/corporate-card-policy-template/,200,Yes,/blog/corporate-card-policy-template/,Corporate Card Policy Template | Volopay,Free corporate card policy template,2380,54,2,2026-03-18,"Article,Breadcrumb",2.3,160
+/blog/what-is-a-corporate-card/,200,Yes,/blog/what-is-a-corporate-card/,What Is a Corporate Card? | Volopay,What is a corporate card?,3120,61,2,2026-02-10,"Article,FAQ,Breadcrumb",2.2,150
+/blog/corporate-card-vs-business-credit-card/,200,Yes,/blog/corporate-card-vs-business-credit-card/,Corporate Card vs Business Credit Card | Volopay,Corporate card vs business credit card,1900,12,3,2023-11-04,"Article,Breadcrumb",2.7,230
+/corporate-card/,301,No,/corporate-cards/,,,0,0,0,2023-04-01,,0,0
+/solutions/startups/,200,Yes,/solutions/startups/,Corporate Cards & Spend Management for Startups | Volopay,Spend controls for startups,1220,18,3,2025-07-16,Breadcrumb,2.5,190
+/solutions/finance-teams/,200,Yes,/solutions/finance-teams/,Spend Management for Finance Teams | Volopay,Give finance control without slowing teams,1180,20,3,2025-09-02,Breadcrumb,2.4,175
+/integrations/quickbooks/,200,Yes,/integrations/quickbooks/,QuickBooks Integration | Volopay,Connect Volopay with QuickBooks,740,17,3,2026-01-12,"SoftwareApplication,Breadcrumb",2.1,160
+/integrations/netsuite/,200,Yes,/integrations/netsuite/,NetSuite Integration | Volopay,Connect Volopay with NetSuite,820,15,3,2026-01-19,"SoftwareApplication,Breadcrumb",2.2,170
+/customers/,200,Yes,/customers/,Volopay Customer Stories,How modern finance teams use Volopay,980,35,2,2026-05-01,"Organization,Breadcrumb",2,150
+/security/,200,Yes,/security/,Security at Volopay,Security built into every transaction,910,38,2,2026-02-22,"Organization,Breadcrumb",2,145

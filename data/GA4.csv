@@ -1,0 +1,834 @@
+week_start,country,device,default_channel,landing_page,page_type,sessions,engaged_sessions,cta_clicks,form_starts,form_submits,thank_you_views
+2026-04-06,United States,Desktop,Organic Search,/corporate-cards/,Money page,135,89,9,5,1,1
+2026-04-06,United States,Mobile,Organic Search,/corporate-cards/,Money page,182,131,13,6,1,1
+2026-04-06,United States,Desktop,Paid Search,/corporate-cards/,Money page,43,30,3,2,1,1
+2026-04-06,United States,Mobile,Paid Search,/corporate-cards/,Money page,45,31,3,1,1,1
+2026-04-06,United States,Desktop,Referral,/corporate-cards/,Money page,18,13,1,0,0,0
+2026-04-06,United States,Mobile,Referral,/corporate-cards/,Money page,24,16,1,1,0,0
+2026-04-06,United States,Desktop,Direct,/corporate-cards/,Money page,31,20,2,1,1,1
+2026-04-06,United States,Mobile,Direct,/corporate-cards/,Money page,43,29,3,1,0,0
+2026-04-06,United States,Desktop,Organic Search,/business-credit-cards/,Money page,54,36,3,2,1,1
+2026-04-06,United States,Mobile,Organic Search,/business-credit-cards/,Money page,74,53,5,3,1,1
+2026-04-06,United States,Desktop,Paid Search,/business-credit-cards/,Money page,14,9,1,1,0,0
+2026-04-06,United States,Mobile,Paid Search,/business-credit-cards/,Money page,17,12,1,1,0,0
+2026-04-06,United States,Desktop,Referral,/business-credit-cards/,Money page,8,5,1,0,0,0
+2026-04-06,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,0,0,0
+2026-04-06,United States,Desktop,Direct,/business-credit-cards/,Money page,12,9,1,0,0,0
+2026-04-06,United States,Mobile,Direct,/business-credit-cards/,Money page,16,11,1,1,0,0
+2026-04-06,United States,Desktop,Organic Search,/expense-management/,Money page,103,70,7,4,2,2
+2026-04-06,United States,Mobile,Organic Search,/expense-management/,Money page,134,86,9,5,2,2
+2026-04-06,United States,Desktop,Paid Search,/expense-management/,Money page,34,23,2,1,1,1
+2026-04-06,United States,Mobile,Paid Search,/expense-management/,Money page,41,27,3,2,1,0
+2026-04-06,United States,Desktop,Referral,/expense-management/,Money page,15,10,1,0,0,0
+2026-04-06,United States,Mobile,Referral,/expense-management/,Money page,21,14,1,1,0,0
+2026-04-06,United States,Desktop,Direct,/expense-management/,Money page,25,16,2,1,0,0
+2026-04-06,United States,Mobile,Direct,/expense-management/,Money page,33,22,2,1,0,0
+2026-04-06,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,92,64,7,3,2,1
+2026-04-06,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,105,71,6,3,1,1
+2026-04-06,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,23,16,2,1,1,1
+2026-04-06,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,33,22,2,1,1,1
+2026-04-06,United States,Desktop,Referral,/accounts-payable-automation/,Money page,11,7,1,0,0,0
+2026-04-06,United States,Mobile,Referral,/accounts-payable-automation/,Money page,13,8,1,1,0,0
+2026-04-06,United States,Desktop,Direct,/accounts-payable-automation/,Money page,18,12,1,1,0,0
+2026-04-06,United States,Mobile,Direct,/accounts-payable-automation/,Money page,24,16,2,1,0,0
+2026-04-06,United States,Desktop,Organic Search,/virtual-cards/,Money page,63,42,4,2,1,1
+2026-04-06,United States,Mobile,Organic Search,/virtual-cards/,Money page,79,53,5,3,1,1
+2026-04-06,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,10,1,1,0,0
+2026-04-06,United States,Mobile,Paid Search,/virtual-cards/,Money page,21,15,2,1,0,0
+2026-04-06,United States,Desktop,Referral,/virtual-cards/,Money page,8,6,1,1,0,0
+2026-04-06,United States,Mobile,Referral,/virtual-cards/,Money page,10,7,1,1,0,0
+2026-04-06,United States,Desktop,Direct,/virtual-cards/,Money page,11,7,1,1,0,0
+2026-04-06,United States,Mobile,Direct,/virtual-cards/,Money page,16,11,1,0,0,0
+2026-04-06,United States,Desktop,Organic Search,/spend-management/,Money page,42,29,3,1,1,0
+2026-04-06,United States,Mobile,Organic Search,/spend-management/,Money page,56,39,4,2,1,1
+2026-04-06,United States,Desktop,Paid Search,/spend-management/,Money page,12,8,1,1,0,0
+2026-04-06,United States,Mobile,Paid Search,/spend-management/,Money page,16,10,1,1,0,0
+2026-04-06,United States,Desktop,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-04-06,United States,Mobile,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-04-06,United States,Desktop,Direct,/spend-management/,Money page,10,7,1,0,0,0
+2026-04-06,United States,Mobile,Direct,/spend-management/,Money page,11,7,1,0,0,0
+2026-04-06,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,296,160,3,1,0,0
+2026-04-06,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,326,187,3,2,0,0
+2026-04-06,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,75,43,1,1,0,0
+2026-04-06,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,105,56,1,1,0,0
+2026-04-06,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,39,23,0,0,0,0
+2026-04-06,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,44,24,0,0,0,0
+2026-04-06,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,67,39,0,0,0,0
+2026-04-06,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,80,42,1,1,0,0
+2026-04-06,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,369,205,3,2,1,1
+2026-04-06,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,422,241,3,1,0,0
+2026-04-06,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,84,47,1,1,0,0
+2026-04-06,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,109,58,1,1,0,0
+2026-04-06,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,45,24,0,0,0,0
+2026-04-06,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,52,28,0,0,0,0
+2026-04-06,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,74,44,1,1,0,0
+2026-04-06,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,87,47,1,1,0,0
+2026-04-13,United States,Desktop,Organic Search,/corporate-cards/,Money page,142,100,10,5,2,1
+2026-04-13,United States,Mobile,Organic Search,/corporate-cards/,Money page,180,126,12,7,1,1
+2026-04-13,United States,Desktop,Paid Search,/corporate-cards/,Money page,38,25,2,1,1,1
+2026-04-13,United States,Mobile,Paid Search,/corporate-cards/,Money page,45,31,3,1,1,0
+2026-04-13,United States,Desktop,Referral,/corporate-cards/,Money page,19,13,1,1,1,1
+2026-04-13,United States,Mobile,Referral,/corporate-cards/,Money page,23,15,2,1,0,0
+2026-04-13,United States,Desktop,Direct,/corporate-cards/,Money page,28,19,2,1,0,0
+2026-04-13,United States,Mobile,Direct,/corporate-cards/,Money page,42,27,2,1,0,0
+2026-04-13,United States,Desktop,Organic Search,/business-credit-cards/,Money page,57,41,4,2,1,1
+2026-04-13,United States,Mobile,Organic Search,/business-credit-cards/,Money page,71,49,5,3,1,1
+2026-04-13,United States,Desktop,Paid Search,/business-credit-cards/,Money page,16,11,1,1,0,0
+2026-04-13,United States,Mobile,Paid Search,/business-credit-cards/,Money page,20,13,1,0,0,0
+2026-04-13,United States,Desktop,Referral,/business-credit-cards/,Money page,6,4,0,0,0,0
+2026-04-13,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,1,0,0
+2026-04-13,United States,Desktop,Direct,/business-credit-cards/,Money page,12,8,1,0,0,0
+2026-04-13,United States,Mobile,Direct,/business-credit-cards/,Money page,16,11,1,0,0,0
+2026-04-13,United States,Desktop,Organic Search,/expense-management/,Money page,127,84,7,3,2,1
+2026-04-13,United States,Mobile,Organic Search,/expense-management/,Money page,158,104,10,6,2,2
+2026-04-13,United States,Desktop,Paid Search,/expense-management/,Money page,31,21,2,1,1,1
+2026-04-13,United States,Mobile,Paid Search,/expense-management/,Money page,37,25,2,1,1,0
+2026-04-13,United States,Desktop,Referral,/expense-management/,Money page,15,10,1,1,0,0
+2026-04-13,United States,Mobile,Referral,/expense-management/,Money page,20,13,1,1,0,0
+2026-04-13,United States,Desktop,Direct,/expense-management/,Money page,25,16,2,1,0,0
+2026-04-13,United States,Mobile,Direct,/expense-management/,Money page,34,22,2,1,0,0
+2026-04-13,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,87,60,6,4,2,2
+2026-04-13,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,118,82,8,4,1,1
+2026-04-13,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,22,16,2,1,1,1
+2026-04-13,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,29,21,2,1,1,1
+2026-04-13,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,1,0,0
+2026-04-13,United States,Mobile,Referral,/accounts-payable-automation/,Money page,14,9,1,1,0,0
+2026-04-13,United States,Desktop,Direct,/accounts-payable-automation/,Money page,17,12,1,1,0,0
+2026-04-13,United States,Mobile,Direct,/accounts-payable-automation/,Money page,25,16,1,1,0,0
+2026-04-13,United States,Desktop,Organic Search,/virtual-cards/,Money page,50,35,3,2,1,1
+2026-04-13,United States,Mobile,Organic Search,/virtual-cards/,Money page,69,45,5,3,1,1
+2026-04-13,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,10,1,1,0,0
+2026-04-13,United States,Mobile,Paid Search,/virtual-cards/,Money page,22,16,1,1,0,0
+2026-04-13,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,0,0,0,0
+2026-04-13,United States,Mobile,Referral,/virtual-cards/,Money page,10,6,1,1,0,0
+2026-04-13,United States,Desktop,Direct,/virtual-cards/,Money page,12,8,1,1,0,0
+2026-04-13,United States,Mobile,Direct,/virtual-cards/,Money page,18,12,1,1,0,0
+2026-04-13,United States,Desktop,Organic Search,/spend-management/,Money page,40,28,3,1,1,0
+2026-04-13,United States,Mobile,Organic Search,/spend-management/,Money page,53,35,3,2,1,1
+2026-04-13,United States,Desktop,Paid Search,/spend-management/,Money page,14,9,1,1,0,0
+2026-04-13,United States,Mobile,Paid Search,/spend-management/,Money page,15,11,1,1,0,0
+2026-04-13,United States,Desktop,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-04-13,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-04-13,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,1,0,0
+2026-04-13,United States,Mobile,Direct,/spend-management/,Money page,13,9,1,0,0,0
+2026-04-13,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,266,146,2,1,0,0
+2026-04-13,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,313,169,2,1,0,0
+2026-04-13,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,84,50,1,0,0,0
+2026-04-13,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,95,50,1,1,0,0
+2026-04-13,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,35,20,0,0,0,0
+2026-04-13,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,51,27,0,0,0,0
+2026-04-13,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,58,30,1,1,0,0
+2026-04-13,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,78,41,1,1,0,0
+2026-04-13,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,314,170,2,1,0,0
+2026-04-13,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,446,238,4,2,0,0
+2026-04-13,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,95,52,1,0,0,0
+2026-04-13,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,127,69,1,1,0,0
+2026-04-13,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,49,29,0,0,0,0
+2026-04-13,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,53,31,0,0,0,0
+2026-04-13,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,82,47,1,0,0,0
+2026-04-13,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,91,51,1,1,0,0
+2026-04-20,United States,Desktop,Organic Search,/corporate-cards/,Money page,134,88,10,6,1,1
+2026-04-20,United States,Mobile,Organic Search,/corporate-cards/,Money page,175,114,12,7,1,1
+2026-04-20,United States,Desktop,Paid Search,/corporate-cards/,Money page,44,31,3,2,1,1
+2026-04-20,United States,Mobile,Paid Search,/corporate-cards/,Money page,45,30,3,2,1,1
+2026-04-20,United States,Desktop,Referral,/corporate-cards/,Money page,18,12,1,1,0,0
+2026-04-20,United States,Mobile,Referral,/corporate-cards/,Money page,22,14,1,0,0,0
+2026-04-20,United States,Desktop,Direct,/corporate-cards/,Money page,29,21,2,1,1,1
+2026-04-20,United States,Mobile,Direct,/corporate-cards/,Money page,41,28,3,1,0,0
+2026-04-20,United States,Desktop,Organic Search,/business-credit-cards/,Money page,47,31,3,1,1,1
+2026-04-20,United States,Mobile,Organic Search,/business-credit-cards/,Money page,68,48,4,2,1,1
+2026-04-20,United States,Desktop,Paid Search,/business-credit-cards/,Money page,15,11,1,1,1,0
+2026-04-20,United States,Mobile,Paid Search,/business-credit-cards/,Money page,20,14,1,1,0,0
+2026-04-20,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-04-20,United States,Mobile,Referral,/business-credit-cards/,Money page,8,6,1,0,0,0
+2026-04-20,United States,Desktop,Direct,/business-credit-cards/,Money page,12,8,1,1,0,0
+2026-04-20,United States,Mobile,Direct,/business-credit-cards/,Money page,15,10,1,0,0,0
+2026-04-20,United States,Desktop,Organic Search,/expense-management/,Money page,102,68,7,4,2,2
+2026-04-20,United States,Mobile,Organic Search,/expense-management/,Money page,130,89,9,5,2,2
+2026-04-20,United States,Desktop,Paid Search,/expense-management/,Money page,32,22,2,1,1,0
+2026-04-20,United States,Mobile,Paid Search,/expense-management/,Money page,37,24,2,1,1,1
+2026-04-20,United States,Desktop,Referral,/expense-management/,Money page,16,11,1,0,0,0
+2026-04-20,United States,Mobile,Referral,/expense-management/,Money page,19,13,1,1,0,0
+2026-04-20,United States,Desktop,Direct,/expense-management/,Money page,25,16,2,1,0,0
+2026-04-20,United States,Mobile,Direct,/expense-management/,Money page,30,21,2,1,0,0
+2026-04-20,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,74,52,4,2,1,1
+2026-04-20,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,106,73,6,3,1,0
+2026-04-20,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,24,15,2,1,1,1
+2026-04-20,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,27,18,2,1,1,1
+2026-04-20,United States,Desktop,Referral,/accounts-payable-automation/,Money page,12,8,1,1,0,0
+2026-04-20,United States,Mobile,Referral,/accounts-payable-automation/,Money page,14,9,1,0,0,0
+2026-04-20,United States,Desktop,Direct,/accounts-payable-automation/,Money page,18,12,1,1,0,0
+2026-04-20,United States,Mobile,Direct,/accounts-payable-automation/,Money page,24,16,2,1,0,0
+2026-04-20,United States,Desktop,Organic Search,/virtual-cards/,Money page,62,44,4,2,1,1
+2026-04-20,United States,Mobile,Organic Search,/virtual-cards/,Money page,65,42,4,2,1,1
+2026-04-20,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,10,1,1,0,0
+2026-04-20,United States,Mobile,Paid Search,/virtual-cards/,Money page,23,15,1,1,0,0
+2026-04-20,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,0,0,0,0
+2026-04-20,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,1,0,0
+2026-04-20,United States,Desktop,Direct,/virtual-cards/,Money page,11,8,1,0,0,0
+2026-04-20,United States,Mobile,Direct,/virtual-cards/,Money page,14,9,1,0,0,0
+2026-04-20,United States,Desktop,Organic Search,/spend-management/,Money page,48,33,3,2,1,0
+2026-04-20,United States,Mobile,Organic Search,/spend-management/,Money page,51,34,3,2,1,1
+2026-04-20,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,1,0,0
+2026-04-20,United States,Mobile,Paid Search,/spend-management/,Money page,16,11,1,1,0,0
+2026-04-20,United States,Desktop,Referral,/spend-management/,Money page,5,4,0,0,0,0
+2026-04-20,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-04-20,United States,Desktop,Direct,/spend-management/,Money page,11,8,1,1,0,0
+2026-04-20,United States,Mobile,Direct,/spend-management/,Money page,11,8,1,0,0,0
+2026-04-20,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,279,160,2,1,0,0
+2026-04-20,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,398,227,3,2,1,1
+2026-04-20,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,74,39,1,1,0,0
+2026-04-20,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,107,59,1,1,0,0
+2026-04-20,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,39,21,0,0,0,0
+2026-04-20,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,45,23,0,0,0,0
+2026-04-20,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,65,34,1,1,0,0
+2026-04-20,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,81,48,1,1,0,0
+2026-04-20,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,355,194,3,2,0,0
+2026-04-20,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,450,257,3,1,1,1
+2026-04-20,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,88,51,1,1,0,0
+2026-04-20,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,123,74,1,0,0,0
+2026-04-20,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,40,23,0,0,0,0
+2026-04-20,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,61,32,0,0,0,0
+2026-04-20,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,77,45,1,1,0,0
+2026-04-20,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,90,52,1,0,0,0
+2026-04-27,United States,Desktop,Organic Search,/corporate-cards/,Money page,129,92,7,4,2,2
+2026-04-27,United States,Mobile,Organic Search,/corporate-cards/,Money page,157,108,9,5,1,1
+2026-04-27,United States,Desktop,Paid Search,/corporate-cards/,Money page,36,25,2,1,1,1
+2026-04-27,United States,Mobile,Paid Search,/corporate-cards/,Money page,54,38,3,2,1,1
+2026-04-27,United States,Desktop,Referral,/corporate-cards/,Money page,19,13,1,1,0,0
+2026-04-27,United States,Mobile,Referral,/corporate-cards/,Money page,22,15,1,1,0,0
+2026-04-27,United States,Desktop,Direct,/corporate-cards/,Money page,28,19,2,1,0,0
+2026-04-27,United States,Mobile,Direct,/corporate-cards/,Money page,38,26,3,1,0,0
+2026-04-27,United States,Desktop,Organic Search,/business-credit-cards/,Money page,51,35,3,2,1,1
+2026-04-27,United States,Mobile,Organic Search,/business-credit-cards/,Money page,65,45,5,2,1,1
+2026-04-27,United States,Desktop,Paid Search,/business-credit-cards/,Money page,14,9,1,1,0,0
+2026-04-27,United States,Mobile,Paid Search,/business-credit-cards/,Money page,19,13,1,1,0,0
+2026-04-27,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-04-27,United States,Mobile,Referral,/business-credit-cards/,Money page,8,5,1,0,0,0
+2026-04-27,United States,Desktop,Direct,/business-credit-cards/,Money page,11,8,1,1,0,0
+2026-04-27,United States,Mobile,Direct,/business-credit-cards/,Money page,14,9,1,1,0,0
+2026-04-27,United States,Desktop,Organic Search,/expense-management/,Money page,115,78,7,4,2,2
+2026-04-27,United States,Mobile,Organic Search,/expense-management/,Money page,141,97,10,5,2,2
+2026-04-27,United States,Desktop,Paid Search,/expense-management/,Money page,32,23,2,1,1,1
+2026-04-27,United States,Mobile,Paid Search,/expense-management/,Money page,41,27,3,2,1,1
+2026-04-27,United States,Desktop,Referral,/expense-management/,Money page,15,10,1,1,0,0
+2026-04-27,United States,Mobile,Referral,/expense-management/,Money page,20,14,1,1,0,0
+2026-04-27,United States,Desktop,Direct,/expense-management/,Money page,25,17,2,1,0,0
+2026-04-27,United States,Mobile,Direct,/expense-management/,Money page,35,24,3,1,0,0
+2026-04-27,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,79,51,5,3,1,0
+2026-04-27,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,104,74,8,4,1,1
+2026-04-27,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,24,17,1,1,1,1
+2026-04-27,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,29,20,2,1,1,1
+2026-04-27,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,0,0,0
+2026-04-27,United States,Mobile,Referral,/accounts-payable-automation/,Money page,15,10,1,0,0,0
+2026-04-27,United States,Desktop,Direct,/accounts-payable-automation/,Money page,20,13,1,1,0,0
+2026-04-27,United States,Mobile,Direct,/accounts-payable-automation/,Money page,22,14,1,1,0,0
+2026-04-27,United States,Desktop,Organic Search,/virtual-cards/,Money page,60,41,4,2,1,1
+2026-04-27,United States,Mobile,Organic Search,/virtual-cards/,Money page,71,49,4,2,1,1
+2026-04-27,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,11,1,1,0,0
+2026-04-27,United States,Mobile,Paid Search,/virtual-cards/,Money page,20,14,1,0,0,0
+2026-04-27,United States,Desktop,Referral,/virtual-cards/,Money page,8,6,0,0,0,0
+2026-04-27,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,0,0,0
+2026-04-27,United States,Desktop,Direct,/virtual-cards/,Money page,11,7,1,1,0,0
+2026-04-27,United States,Mobile,Direct,/virtual-cards/,Money page,15,10,1,1,0,0
+2026-04-27,United States,Desktop,Organic Search,/spend-management/,Money page,47,30,3,2,1,1
+2026-04-27,United States,Mobile,Organic Search,/spend-management/,Money page,49,32,4,2,1,1
+2026-04-27,United States,Desktop,Paid Search,/spend-management/,Money page,12,8,1,1,0,0
+2026-04-27,United States,Mobile,Paid Search,/spend-management/,Money page,16,11,1,1,0,0
+2026-04-27,United States,Desktop,Referral,/spend-management/,Money page,5,3,0,0,0,0
+2026-04-27,United States,Mobile,Referral,/spend-management/,Money page,8,6,1,1,0,0
+2026-04-27,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,1,0,0
+2026-04-27,United States,Mobile,Direct,/spend-management/,Money page,11,8,1,1,0,0
+2026-04-27,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,259,155,2,1,0,0
+2026-04-27,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,352,183,2,1,0,0
+2026-04-27,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,84,49,1,1,0,0
+2026-04-27,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,99,59,1,1,0,0
+2026-04-27,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,33,18,0,0,0,0
+2026-04-27,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,41,23,0,0,0,0
+2026-04-27,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,65,35,0,0,0,0
+2026-04-27,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,80,44,1,0,0,0
+2026-04-27,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,336,179,2,1,1,1
+2026-04-27,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,447,263,3,2,1,1
+2026-04-27,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,86,45,1,1,0,0
+2026-04-27,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,125,68,1,1,0,0
+2026-04-27,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,41,22,0,0,0,0
+2026-04-27,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,62,37,1,0,0,0
+2026-04-27,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,73,39,1,1,0,0
+2026-04-27,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,86,47,1,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/corporate-cards/,Money page,133,95,9,5,1,1
+2026-05-04,United States,Mobile,Organic Search,/corporate-cards/,Money page,182,125,10,5,1,1
+2026-05-04,United States,Desktop,Paid Search,/corporate-cards/,Money page,35,23,2,1,1,1
+2026-05-04,United States,Mobile,Paid Search,/corporate-cards/,Money page,54,36,3,2,1,1
+2026-05-04,United States,Desktop,Referral,/corporate-cards/,Money page,19,12,1,1,1,1
+2026-05-04,United States,Mobile,Referral,/corporate-cards/,Money page,25,17,2,1,1,1
+2026-05-04,United States,Desktop,Direct,/corporate-cards/,Money page,27,19,2,1,0,0
+2026-05-04,United States,Mobile,Direct,/corporate-cards/,Money page,35,25,3,1,1,1
+2026-05-04,United States,Desktop,Organic Search,/business-credit-cards/,Money page,49,33,3,2,1,1
+2026-05-04,United States,Mobile,Organic Search,/business-credit-cards/,Money page,68,47,4,2,1,1
+2026-05-04,United States,Desktop,Paid Search,/business-credit-cards/,Money page,15,10,1,1,1,0
+2026-05-04,United States,Mobile,Paid Search,/business-credit-cards/,Money page,17,12,1,1,0,0
+2026-05-04,United States,Desktop,Referral,/business-credit-cards/,Money page,6,4,0,0,0,0
+2026-05-04,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,1,0,0
+2026-05-04,United States,Desktop,Direct,/business-credit-cards/,Money page,12,8,1,1,0,0
+2026-05-04,United States,Mobile,Direct,/business-credit-cards/,Money page,14,9,1,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/expense-management/,Money page,118,76,8,4,2,2
+2026-05-04,United States,Mobile,Organic Search,/expense-management/,Money page,154,104,11,6,2,2
+2026-05-04,United States,Desktop,Paid Search,/expense-management/,Money page,31,22,2,1,1,1
+2026-05-04,United States,Mobile,Paid Search,/expense-management/,Money page,38,26,3,1,1,1
+2026-05-04,United States,Desktop,Referral,/expense-management/,Money page,16,11,1,1,0,0
+2026-05-04,United States,Mobile,Referral,/expense-management/,Money page,19,13,1,1,0,0
+2026-05-04,United States,Desktop,Direct,/expense-management/,Money page,23,15,1,1,0,0
+2026-05-04,United States,Mobile,Direct,/expense-management/,Money page,31,22,2,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,92,60,7,4,2,2
+2026-05-04,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,106,71,7,4,1,1
+2026-05-04,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,24,16,2,1,1,1
+2026-05-04,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,33,22,2,1,1,1
+2026-05-04,United States,Desktop,Referral,/accounts-payable-automation/,Money page,12,8,1,0,0,0
+2026-05-04,United States,Mobile,Referral,/accounts-payable-automation/,Money page,14,9,1,0,0,0
+2026-05-04,United States,Desktop,Direct,/accounts-payable-automation/,Money page,20,14,1,1,0,0
+2026-05-04,United States,Mobile,Direct,/accounts-payable-automation/,Money page,23,15,2,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/virtual-cards/,Money page,57,38,4,2,1,1
+2026-05-04,United States,Mobile,Organic Search,/virtual-cards/,Money page,70,49,5,3,1,1
+2026-05-04,United States,Desktop,Paid Search,/virtual-cards/,Money page,14,9,1,1,0,0
+2026-05-04,United States,Mobile,Paid Search,/virtual-cards/,Money page,19,12,1,0,0,0
+2026-05-04,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,1,1,0,0
+2026-05-04,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,1,0,0
+2026-05-04,United States,Desktop,Direct,/virtual-cards/,Money page,13,9,1,1,0,0
+2026-05-04,United States,Mobile,Direct,/virtual-cards/,Money page,15,11,1,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/spend-management/,Money page,43,29,3,2,1,1
+2026-05-04,United States,Mobile,Organic Search,/spend-management/,Money page,49,32,3,2,0,0
+2026-05-04,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,1,0,0
+2026-05-04,United States,Mobile,Paid Search,/spend-management/,Money page,16,10,1,1,0,0
+2026-05-04,United States,Desktop,Referral,/spend-management/,Money page,5,3,0,0,0,0
+2026-05-04,United States,Mobile,Referral,/spend-management/,Money page,7,5,1,1,0,0
+2026-05-04,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,1,0,0
+2026-05-04,United States,Mobile,Direct,/spend-management/,Money page,11,8,1,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,273,157,2,1,0,0
+2026-05-04,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,320,184,2,1,0,0
+2026-05-04,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,80,46,1,1,0,0
+2026-05-04,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,105,62,1,0,0,0
+2026-05-04,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,35,19,0,0,0,0
+2026-05-04,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,51,29,0,0,0,0
+2026-05-04,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,70,39,1,0,0,0
+2026-05-04,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,75,43,1,1,0,0
+2026-05-04,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,361,216,3,2,0,0
+2026-05-04,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,495,284,4,2,0,0
+2026-05-04,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,89,51,1,1,0,0
+2026-05-04,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,123,71,1,1,0,0
+2026-05-04,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,43,23,0,0,0,0
+2026-05-04,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,60,32,0,0,0,0
+2026-05-04,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,84,48,1,1,0,0
+2026-05-04,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,108,57,1,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/corporate-cards/,Money page,149,105,11,5,2,2
+2026-05-11,United States,Mobile,Organic Search,/corporate-cards/,Money page,190,129,13,7,2,2
+2026-05-11,United States,Desktop,Paid Search,/corporate-cards/,Money page,35,23,2,1,1,1
+2026-05-11,United States,Mobile,Paid Search,/corporate-cards/,Money page,55,36,3,2,1,1
+2026-05-11,United States,Desktop,Referral,/corporate-cards/,Money page,17,12,1,1,0,0
+2026-05-11,United States,Mobile,Referral,/corporate-cards/,Money page,25,16,2,1,0,0
+2026-05-11,United States,Desktop,Direct,/corporate-cards/,Money page,34,23,2,1,1,0
+2026-05-11,United States,Mobile,Direct,/corporate-cards/,Money page,37,24,3,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/business-credit-cards/,Money page,50,34,3,2,1,1
+2026-05-11,United States,Mobile,Organic Search,/business-credit-cards/,Money page,61,40,4,2,1,1
+2026-05-11,United States,Desktop,Paid Search,/business-credit-cards/,Money page,15,11,1,1,1,1
+2026-05-11,United States,Mobile,Paid Search,/business-credit-cards/,Money page,17,12,1,0,0,0
+2026-05-11,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-05-11,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,1,0,0
+2026-05-11,United States,Desktop,Direct,/business-credit-cards/,Money page,12,8,1,0,0,0
+2026-05-11,United States,Mobile,Direct,/business-credit-cards/,Money page,14,10,1,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/expense-management/,Money page,114,76,8,5,2,2
+2026-05-11,United States,Mobile,Organic Search,/expense-management/,Money page,131,92,9,4,1,1
+2026-05-11,United States,Desktop,Paid Search,/expense-management/,Money page,34,23,2,1,1,1
+2026-05-11,United States,Mobile,Paid Search,/expense-management/,Money page,38,25,3,1,1,1
+2026-05-11,United States,Desktop,Referral,/expense-management/,Money page,13,9,1,1,0,0
+2026-05-11,United States,Mobile,Referral,/expense-management/,Money page,20,14,1,0,0,0
+2026-05-11,United States,Desktop,Direct,/expense-management/,Money page,27,18,2,1,0,0
+2026-05-11,United States,Mobile,Direct,/expense-management/,Money page,32,21,2,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,77,50,5,2,1,1
+2026-05-11,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,93,61,6,3,1,1
+2026-05-11,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,24,16,2,1,1,1
+2026-05-11,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,29,19,2,1,1,1
+2026-05-11,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,1,0,0
+2026-05-11,United States,Mobile,Referral,/accounts-payable-automation/,Money page,13,9,1,0,0,0
+2026-05-11,United States,Desktop,Direct,/accounts-payable-automation/,Money page,20,14,1,1,0,0
+2026-05-11,United States,Mobile,Direct,/accounts-payable-automation/,Money page,22,15,1,0,0,0
+2026-05-11,United States,Desktop,Organic Search,/virtual-cards/,Money page,58,41,3,1,1,1
+2026-05-11,United States,Mobile,Organic Search,/virtual-cards/,Money page,74,53,5,3,1,1
+2026-05-11,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,10,1,1,1,1
+2026-05-11,United States,Mobile,Paid Search,/virtual-cards/,Money page,19,13,1,1,0,0
+2026-05-11,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,0,0,0,0
+2026-05-11,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,1,0,0
+2026-05-11,United States,Desktop,Direct,/virtual-cards/,Money page,13,9,1,1,0,0
+2026-05-11,United States,Mobile,Direct,/virtual-cards/,Money page,15,10,1,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/spend-management/,Money page,48,32,3,2,1,0
+2026-05-11,United States,Mobile,Organic Search,/spend-management/,Money page,59,39,3,1,1,1
+2026-05-11,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,1,0,0
+2026-05-11,United States,Mobile,Paid Search,/spend-management/,Money page,17,12,1,0,0,0
+2026-05-11,United States,Desktop,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-05-11,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-05-11,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,1,0,0
+2026-05-11,United States,Mobile,Direct,/spend-management/,Money page,12,8,1,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,272,149,2,1,0,0
+2026-05-11,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,385,219,3,2,0,0
+2026-05-11,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,87,49,1,1,0,0
+2026-05-11,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,109,63,1,0,0,0
+2026-05-11,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,39,21,0,0,0,0
+2026-05-11,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,46,25,0,0,0,0
+2026-05-11,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,59,34,1,1,0,0
+2026-05-11,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,82,45,1,1,0,0
+2026-05-11,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,327,188,3,2,1,1
+2026-05-11,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,457,266,3,2,0,0
+2026-05-11,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,89,50,1,1,0,0
+2026-05-11,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,129,67,1,0,0,0
+2026-05-11,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,49,26,0,0,0,0
+2026-05-11,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,61,33,0,0,0,0
+2026-05-11,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,79,42,1,1,0,0
+2026-05-11,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,99,52,1,1,0,0
+2026-05-18,United States,Desktop,Organic Search,/corporate-cards/,Money page,154,106,10,5,1,1
+2026-05-18,United States,Mobile,Organic Search,/corporate-cards/,Money page,183,119,13,7,1,1
+2026-05-18,United States,Desktop,Paid Search,/corporate-cards/,Money page,40,29,3,2,1,1
+2026-05-18,United States,Mobile,Paid Search,/corporate-cards/,Money page,49,33,3,1,1,1
+2026-05-18,United States,Desktop,Referral,/corporate-cards/,Money page,20,14,1,1,1,1
+2026-05-18,United States,Mobile,Referral,/corporate-cards/,Money page,24,16,2,1,1,1
+2026-05-18,United States,Desktop,Direct,/corporate-cards/,Money page,28,18,2,1,1,1
+2026-05-18,United States,Mobile,Direct,/corporate-cards/,Money page,36,24,2,1,1,1
+2026-05-18,United States,Desktop,Organic Search,/business-credit-cards/,Money page,49,33,3,1,1,1
+2026-05-18,United States,Mobile,Organic Search,/business-credit-cards/,Money page,60,43,4,2,1,1
+2026-05-18,United States,Desktop,Paid Search,/business-credit-cards/,Money page,13,9,1,1,0,0
+2026-05-18,United States,Mobile,Paid Search,/business-credit-cards/,Money page,18,12,1,1,0,0
+2026-05-18,United States,Desktop,Referral,/business-credit-cards/,Money page,8,5,1,0,0,0
+2026-05-18,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,0,0,0,0
+2026-05-18,United States,Desktop,Direct,/business-credit-cards/,Money page,13,9,1,1,0,0
+2026-05-18,United States,Mobile,Direct,/business-credit-cards/,Money page,15,11,1,1,0,0
+2026-05-18,United States,Desktop,Organic Search,/expense-management/,Money page,106,69,8,4,2,2
+2026-05-18,United States,Mobile,Organic Search,/expense-management/,Money page,137,88,9,5,2,2
+2026-05-18,United States,Desktop,Paid Search,/expense-management/,Money page,33,22,2,1,1,1
+2026-05-18,United States,Mobile,Paid Search,/expense-management/,Money page,45,31,3,2,1,1
+2026-05-18,United States,Desktop,Referral,/expense-management/,Money page,15,10,1,1,0,0
+2026-05-18,United States,Mobile,Referral,/expense-management/,Money page,18,12,1,1,0,0
+2026-05-18,United States,Desktop,Direct,/expense-management/,Money page,23,16,1,0,0,0
+2026-05-18,United States,Mobile,Direct,/expense-management/,Money page,31,21,2,1,0,0
+2026-05-18,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,80,55,6,3,1,1
+2026-05-18,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,107,74,7,3,1,1
+2026-05-18,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,24,16,2,1,1,1
+2026-05-18,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,32,21,2,1,1,1
+2026-05-18,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,0,0,0
+2026-05-18,United States,Mobile,Referral,/accounts-payable-automation/,Money page,13,8,1,1,0,0
+2026-05-18,United States,Desktop,Direct,/accounts-payable-automation/,Money page,17,11,1,1,0,0
+2026-05-18,United States,Mobile,Direct,/accounts-payable-automation/,Money page,25,17,2,1,0,0
+2026-05-18,United States,Desktop,Organic Search,/virtual-cards/,Money page,52,36,3,2,1,1
+2026-05-18,United States,Mobile,Organic Search,/virtual-cards/,Money page,67,45,4,2,1,1
+2026-05-18,United States,Desktop,Paid Search,/virtual-cards/,Money page,17,12,1,1,0,0
+2026-05-18,United States,Mobile,Paid Search,/virtual-cards/,Money page,21,15,1,1,0,0
+2026-05-18,United States,Desktop,Referral,/virtual-cards/,Money page,8,6,0,0,0,0
+2026-05-18,United States,Mobile,Referral,/virtual-cards/,Money page,10,7,1,1,0,0
+2026-05-18,United States,Desktop,Direct,/virtual-cards/,Money page,12,8,1,1,0,0
+2026-05-18,United States,Mobile,Direct,/virtual-cards/,Money page,17,11,1,0,0,0
+2026-05-18,United States,Desktop,Organic Search,/spend-management/,Money page,47,33,3,1,1,1
+2026-05-18,United States,Mobile,Organic Search,/spend-management/,Money page,52,34,3,1,1,1
+2026-05-18,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,1,0,0
+2026-05-18,United States,Mobile,Paid Search,/spend-management/,Money page,16,11,1,0,0,0
+2026-05-18,United States,Desktop,Referral,/spend-management/,Money page,5,3,0,0,0,0
+2026-05-18,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-05-18,United States,Desktop,Direct,/spend-management/,Money page,11,8,1,0,0,0
+2026-05-18,United States,Mobile,Direct,/spend-management/,Money page,11,7,1,0,0,0
+2026-05-18,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,298,156,2,1,0,0
+2026-05-18,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,413,232,3,2,0,0
+2026-05-18,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,79,46,1,1,0,0
+2026-05-18,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,92,53,1,1,0,0
+2026-05-18,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,40,23,0,0,0,0
+2026-05-18,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,48,28,0,0,0,0
+2026-05-18,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,68,39,1,1,0,0
+2026-05-18,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,88,48,1,1,0,0
+2026-05-18,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,377,203,3,1,1,1
+2026-05-18,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,453,242,4,2,0,0
+2026-05-18,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,111,60,1,1,0,0
+2026-05-18,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,140,76,1,0,0,0
+2026-05-18,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,52,30,0,0,0,0
+2026-05-18,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,64,36,1,1,0,0
+2026-05-18,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,82,49,1,1,0,0
+2026-05-18,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,95,51,1,1,0,0
+
+2026-05-25,United States,Desktop,Organic Search,/corporate-cards/,Money page,143,100,8,4,1,1
+2026-05-25,United States,Mobile,Organic Search,/corporate-cards/,Money page,175,117,12,0,1,1
+2026-05-25,United States,Desktop,Paid Search,/corporate-cards/,Money page,43,29,3,2,2,2
+2026-05-25,United States,Mobile,Paid Search,/corporate-cards/,Money page,51,36,3,2,1,1
+2026-05-25,United States,Desktop,Referral,/corporate-cards/,Money page,17,12,1,1,0,0
+2026-05-25,United States,Mobile,Referral,/corporate-cards/,Money page,26,17,2,1,0,0
+2026-05-25,United States,Desktop,Direct,/corporate-cards/,Money page,27,18,2,1,1,1
+2026-05-25,United States,Mobile,Direct,/corporate-cards/,Money page,43,30,3,2,1,1
+2026-05-25,United States,Desktop,Organic Search,/business-credit-cards/,Money page,57,39,3,2,1,1
+2026-05-25,United States,Mobile,Organic Search,/business-credit-cards/,Money page,71,46,5,2,1,1
+2026-05-25,United States,Desktop,Paid Search,/business-credit-cards/,Money page,13,9,1,1,0,0
+2026-05-25,United States,Mobile,Paid Search,/business-credit-cards/,Money page,21,15,1,1,0,0
+2026-05-25,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-05-25,United States,Mobile,Referral,/business-credit-cards/,Money page,8,6,0,0,0,0
+2026-05-25,United States,Desktop,Direct,/business-credit-cards/,Money page,11,7,1,0,0,0
+2026-05-25,United States,Mobile,Direct,/business-credit-cards/,Money page,13,9,1,1,0,0
+2026-05-25,United States,Desktop,Organic Search,/expense-management/,Money page,122,88,7,4,2,1
+2026-05-25,United States,Mobile,Organic Search,/expense-management/,Money page,128,83,9,5,2,1
+2026-05-25,United States,Desktop,Paid Search,/expense-management/,Money page,32,23,2,1,1,1
+2026-05-25,United States,Mobile,Paid Search,/expense-management/,Money page,42,28,3,2,1,1
+2026-05-25,United States,Desktop,Referral,/expense-management/,Money page,15,10,1,0,0,0
+2026-05-25,United States,Mobile,Referral,/expense-management/,Money page,20,14,1,0,0,0
+2026-05-25,United States,Desktop,Direct,/expense-management/,Money page,22,14,1,0,0,0
+2026-05-25,United States,Mobile,Direct,/expense-management/,Money page,29,19,2,1,0,0
+2026-05-25,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,89,61,5,3,1,1
+2026-05-25,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,110,73,8,4,1,1
+2026-05-25,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,23,16,1,1,1,1
+2026-05-25,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,31,20,2,1,1,1
+2026-05-25,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,1,0,0
+2026-05-25,United States,Mobile,Referral,/accounts-payable-automation/,Money page,14,10,1,1,0,0
+2026-05-25,United States,Desktop,Direct,/accounts-payable-automation/,Money page,18,12,1,0,0,0
+2026-05-25,United States,Mobile,Direct,/accounts-payable-automation/,Money page,24,16,2,1,0,0
+2026-05-25,United States,Desktop,Organic Search,/virtual-cards/,Money page,56,40,3,2,1,1
+2026-05-25,United States,Mobile,Organic Search,/virtual-cards/,Money page,73,48,5,3,1,1
+2026-05-25,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,11,1,0,0,0
+2026-05-25,United States,Mobile,Paid Search,/virtual-cards/,Money page,21,14,1,1,0,0
+2026-05-25,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,0,0,0,0
+2026-05-25,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,1,0,0
+2026-05-25,United States,Desktop,Direct,/virtual-cards/,Money page,13,9,1,1,0,0
+2026-05-25,United States,Mobile,Direct,/virtual-cards/,Money page,15,10,1,1,0,0
+2026-05-25,United States,Desktop,Organic Search,/spend-management/,Money page,46,30,3,2,1,1
+2026-05-25,United States,Mobile,Organic Search,/spend-management/,Money page,58,39,3,2,1,1
+2026-05-25,United States,Desktop,Paid Search,/spend-management/,Money page,13,8,1,1,0,0
+2026-05-25,United States,Mobile,Paid Search,/spend-management/,Money page,14,9,1,1,0,0
+2026-05-25,United States,Desktop,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-05-25,United States,Mobile,Referral,/spend-management/,Money page,7,4,1,1,0,0
+2026-05-25,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,1,0,0
+2026-05-25,United States,Mobile,Direct,/spend-management/,Money page,12,8,1,1,0,0
+2026-05-25,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,267,143,2,1,0,0
+2026-05-25,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,366,202,3,2,0,0
+2026-05-25,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,85,46,1,1,0,0
+2026-05-25,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,102,60,1,1,0,0
+2026-05-25,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,34,20,0,0,0,0
+2026-05-25,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,54,29,0,0,0,0
+2026-05-25,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,67,40,0,0,0,0
+2026-05-25,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,80,47,1,1,0,0
+2026-05-25,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,386,221,3,2,0,0
+2026-05-25,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,439,229,4,2,1,1
+2026-05-25,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,101,56,1,1,0,0
+2026-05-25,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,141,80,1,1,0,0
+2026-05-25,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,48,28,0,0,0,0
+2026-05-25,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,60,34,1,1,0,0
+2026-05-25,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,81,44,1,1,0,0
+2026-05-25,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,101,57,1,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/corporate-cards/,Money page,130,93,8,4,1,1
+2026-06-01,United States,Mobile,Organic Search,/corporate-cards/,Money page,186,119,10,0,1,1
+2026-06-01,United States,Desktop,Paid Search,/corporate-cards/,Money page,38,25,2,1,1,1
+2026-06-01,United States,Mobile,Paid Search,/corporate-cards/,Money page,44,29,3,2,1,1
+2026-06-01,United States,Desktop,Referral,/corporate-cards/,Money page,16,11,1,1,0,0
+2026-06-01,United States,Mobile,Referral,/corporate-cards/,Money page,25,18,2,1,0,0
+2026-06-01,United States,Desktop,Direct,/corporate-cards/,Money page,32,23,2,1,0,0
+2026-06-01,United States,Mobile,Direct,/corporate-cards/,Money page,34,24,2,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/business-credit-cards/,Money page,48,32,3,1,1,1
+2026-06-01,United States,Mobile,Organic Search,/business-credit-cards/,Money page,74,48,4,2,1,1
+2026-06-01,United States,Desktop,Paid Search,/business-credit-cards/,Money page,13,9,1,0,0,0
+2026-06-01,United States,Mobile,Paid Search,/business-credit-cards/,Money page,18,12,1,1,0,0
+2026-06-01,United States,Desktop,Referral,/business-credit-cards/,Money page,6,4,0,0,0,0
+2026-06-01,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,1,0,0
+2026-06-01,United States,Desktop,Direct,/business-credit-cards/,Money page,11,7,1,1,0,0
+2026-06-01,United States,Mobile,Direct,/business-credit-cards/,Money page,14,10,1,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/expense-management/,Money page,114,79,8,5,2,2
+2026-06-01,United States,Mobile,Organic Search,/expense-management/,Money page,148,96,9,5,2,2
+2026-06-01,United States,Desktop,Paid Search,/expense-management/,Money page,33,23,2,1,1,1
+2026-06-01,United States,Mobile,Paid Search,/expense-management/,Money page,36,23,2,1,1,1
+2026-06-01,United States,Desktop,Referral,/expense-management/,Money page,13,9,1,1,0,0
+2026-06-01,United States,Mobile,Referral,/expense-management/,Money page,17,11,1,1,0,0
+2026-06-01,United States,Desktop,Direct,/expense-management/,Money page,27,18,2,1,0,0
+2026-06-01,United States,Mobile,Direct,/expense-management/,Money page,32,22,2,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,84,56,6,4,2,1
+2026-06-01,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,109,78,7,4,1,1
+2026-06-01,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,25,16,1,1,1,1
+2026-06-01,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,26,17,2,1,0,0
+2026-06-01,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,6,1,1,0,0
+2026-06-01,United States,Mobile,Referral,/accounts-payable-automation/,Money page,13,9,1,1,0,0
+2026-06-01,United States,Desktop,Direct,/accounts-payable-automation/,Money page,18,12,1,1,0,0
+2026-06-01,United States,Mobile,Direct,/accounts-payable-automation/,Money page,22,15,1,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/virtual-cards/,Money page,54,36,4,2,1,1
+2026-06-01,United States,Mobile,Organic Search,/virtual-cards/,Money page,78,53,4,2,1,1
+2026-06-01,United States,Desktop,Paid Search,/virtual-cards/,Money page,14,10,1,0,0,0
+2026-06-01,United States,Mobile,Paid Search,/virtual-cards/,Money page,19,13,1,1,0,0
+2026-06-01,United States,Desktop,Referral,/virtual-cards/,Money page,8,5,1,1,0,0
+2026-06-01,United States,Mobile,Referral,/virtual-cards/,Money page,10,7,1,0,0,0
+2026-06-01,United States,Desktop,Direct,/virtual-cards/,Money page,11,7,1,0,0,0
+2026-06-01,United States,Mobile,Direct,/virtual-cards/,Money page,17,11,1,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/spend-management/,Money page,41,27,2,1,1,1
+2026-06-01,United States,Mobile,Organic Search,/spend-management/,Money page,61,42,4,2,1,1
+2026-06-01,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,1,0,0
+2026-06-01,United States,Mobile,Paid Search,/spend-management/,Money page,14,9,1,1,0,0
+2026-06-01,United States,Desktop,Referral,/spend-management/,Money page,5,3,0,0,0,0
+2026-06-01,United States,Mobile,Referral,/spend-management/,Money page,8,6,1,0,0,0
+2026-06-01,United States,Desktop,Direct,/spend-management/,Money page,10,6,1,1,0,0
+2026-06-01,United States,Mobile,Direct,/spend-management/,Money page,11,8,1,1,0,0
+2026-06-01,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,287,150,3,1,0,0
+2026-06-01,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,399,219,4,2,0,0
+2026-06-01,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,86,49,1,1,0,0
+2026-06-01,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,110,63,1,1,0,0
+2026-06-01,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,40,21,0,0,0,0
+2026-06-01,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,49,28,0,0,0,0
+2026-06-01,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,59,31,0,0,0,0
+2026-06-01,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,85,49,1,0,0,0
+2026-06-01,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,363,206,3,1,1,1
+2026-06-01,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,411,237,3,1,1,1
+2026-06-01,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,95,53,1,1,0,0
+2026-06-01,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,136,72,1,1,0,0
+2026-06-01,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,53,32,0,0,0,0
+2026-06-01,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,58,31,0,0,0,0
+2026-06-01,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,89,49,1,1,0,0
+2026-06-01,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,113,66,1,1,0,0
+2026-06-08,United States,Desktop,Organic Search,/corporate-cards/,Money page,125,81,7,4,1,1
+2026-06-08,United States,Mobile,Organic Search,/corporate-cards/,Money page,170,121,10,0,1,1
+2026-06-08,United States,Desktop,Paid Search,/corporate-cards/,Money page,43,29,3,2,1,1
+2026-06-08,United States,Mobile,Paid Search,/corporate-cards/,Money page,47,32,3,2,1,1
+2026-06-08,United States,Desktop,Referral,/corporate-cards/,Money page,16,11,1,0,0,0
+2026-06-08,United States,Mobile,Referral,/corporate-cards/,Money page,23,15,1,1,0,0
+2026-06-08,United States,Desktop,Direct,/corporate-cards/,Money page,30,19,2,1,1,1
+2026-06-08,United States,Mobile,Direct,/corporate-cards/,Money page,43,29,3,1,0,0
+2026-06-08,United States,Desktop,Organic Search,/business-credit-cards/,Money page,49,35,3,1,1,1
+2026-06-08,United States,Mobile,Organic Search,/business-credit-cards/,Money page,62,45,4,2,1,1
+2026-06-08,United States,Desktop,Paid Search,/business-credit-cards/,Money page,14,9,1,1,0,0
+2026-06-08,United States,Mobile,Paid Search,/business-credit-cards/,Money page,19,13,1,1,0,0
+2026-06-08,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-06-08,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,1,0,0
+2026-06-08,United States,Desktop,Direct,/business-credit-cards/,Money page,10,7,1,1,0,0
+2026-06-08,United States,Mobile,Direct,/business-credit-cards/,Money page,15,11,1,0,0,0
+2026-06-08,United States,Desktop,Organic Search,/expense-management/,Money page,109,71,7,4,2,2
+2026-06-08,United States,Mobile,Organic Search,/expense-management/,Money page,144,103,9,5,2,2
+2026-06-08,United States,Desktop,Paid Search,/expense-management/,Money page,32,22,2,1,1,1
+2026-06-08,United States,Mobile,Paid Search,/expense-management/,Money page,36,23,3,2,1,1
+2026-06-08,United States,Desktop,Referral,/expense-management/,Money page,16,11,1,0,0,0
+2026-06-08,United States,Mobile,Referral,/expense-management/,Money page,17,11,1,1,0,0
+2026-06-08,United States,Desktop,Direct,/expense-management/,Money page,25,17,2,1,0,0
+2026-06-08,United States,Mobile,Direct,/expense-management/,Money page,34,24,2,1,0,0
+2026-06-08,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,76,50,5,2,1,1
+2026-06-08,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,95,66,7,4,1,1
+2026-06-08,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,23,17,2,1,1,1
+2026-06-08,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,28,18,2,1,1,1
+2026-06-08,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,0,0,0
+2026-06-08,United States,Mobile,Referral,/accounts-payable-automation/,Money page,12,9,1,1,0,0
+2026-06-08,United States,Desktop,Direct,/accounts-payable-automation/,Money page,19,13,1,1,0,0
+2026-06-08,United States,Mobile,Direct,/accounts-payable-automation/,Money page,26,19,1,1,0,0
+2026-06-08,United States,Desktop,Organic Search,/virtual-cards/,Money page,52,36,4,2,1,1
+2026-06-08,United States,Mobile,Organic Search,/virtual-cards/,Money page,74,51,4,2,1,1
+2026-06-08,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,11,1,0,0,0
+2026-06-08,United States,Mobile,Paid Search,/virtual-cards/,Money page,19,12,1,0,0,0
+2026-06-08,United States,Desktop,Referral,/virtual-cards/,Money page,8,5,1,1,0,0
+2026-06-08,United States,Mobile,Referral,/virtual-cards/,Money page,8,5,1,0,0,0
+2026-06-08,United States,Desktop,Direct,/virtual-cards/,Money page,11,8,1,1,0,0
+2026-06-08,United States,Mobile,Direct,/virtual-cards/,Money page,16,10,1,1,0,0
+2026-06-08,United States,Desktop,Organic Search,/spend-management/,Money page,38,26,3,2,1,1
+2026-06-08,United States,Mobile,Organic Search,/spend-management/,Money page,52,35,3,2,1,1
+2026-06-08,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,1,0,0
+2026-06-08,United States,Mobile,Paid Search,/spend-management/,Money page,16,10,1,1,0,0
+2026-06-08,United States,Desktop,Referral,/spend-management/,Money page,5,3,0,0,0,0
+2026-06-08,United States,Mobile,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-06-08,United States,Desktop,Direct,/spend-management/,Money page,10,6,1,1,0,0
+2026-06-08,United States,Mobile,Direct,/spend-management/,Money page,12,8,1,1,0,0
+2026-06-08,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,303,180,2,1,0,0
+2026-06-08,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,370,219,3,2,0,0
+2026-06-08,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,78,46,1,0,0,0
+2026-06-08,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,107,56,1,0,0,0
+2026-06-08,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,35,18,0,0,0,0
+2026-06-08,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,44,24,0,0,0,0
+2026-06-08,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,67,36,1,1,0,0
+2026-06-08,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,94,54,1,0,0,0
+2026-06-08,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,369,199,3,2,0,0
+2026-06-08,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,482,288,3,1,0,0
+2026-06-08,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,100,56,1,1,0,0
+2026-06-08,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,146,85,1,1,0,0
+2026-06-08,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,50,28,0,0,0,0
+2026-06-08,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,61,35,0,0,0,0
+2026-06-08,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,80,46,1,1,0,0
+2026-06-08,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,91,50,1,0,0,0
+2026-06-15,United States,Desktop,Organic Search,/corporate-cards/,Money page,125,81,7,4,1,1
+2026-06-15,United States,Mobile,Organic Search,/corporate-cards/,Money page,175,112,11,0,1,1
+2026-06-15,United States,Desktop,Paid Search,/corporate-cards/,Money page,39,28,2,1,1,1
+2026-06-15,United States,Mobile,Paid Search,/corporate-cards/,Money page,44,30,3,2,1,1
+2026-06-15,United States,Desktop,Referral,/corporate-cards/,Money page,17,12,1,0,0,0
+2026-06-15,United States,Mobile,Referral,/corporate-cards/,Money page,22,14,2,1,0,0
+2026-06-15,United States,Desktop,Direct,/corporate-cards/,Money page,32,21,2,1,0,0
+2026-06-15,United States,Mobile,Direct,/corporate-cards/,Money page,38,26,2,1,1,1
+2026-06-15,United States,Desktop,Organic Search,/business-credit-cards/,Money page,51,35,4,2,1,1
+2026-06-15,United States,Mobile,Organic Search,/business-credit-cards/,Money page,72,47,5,3,1,1
+2026-06-15,United States,Desktop,Paid Search,/business-credit-cards/,Money page,16,11,1,1,1,1
+2026-06-15,United States,Mobile,Paid Search,/business-credit-cards/,Money page,19,13,1,1,0,0
+2026-06-15,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-06-15,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,1,0,0
+2026-06-15,United States,Desktop,Direct,/business-credit-cards/,Money page,11,7,1,1,0,0
+2026-06-15,United States,Mobile,Direct,/business-credit-cards/,Money page,13,9,1,0,0,0
+2026-06-15,United States,Desktop,Organic Search,/expense-management/,Money page,108,73,7,3,2,2
+2026-06-15,United States,Mobile,Organic Search,/expense-management/,Money page,129,86,8,5,2,2
+2026-06-15,United States,Desktop,Paid Search,/expense-management/,Money page,30,20,2,1,1,1
+2026-06-15,United States,Mobile,Paid Search,/expense-management/,Money page,43,28,2,1,1,1
+2026-06-15,United States,Desktop,Referral,/expense-management/,Money page,13,9,1,1,0,0
+2026-06-15,United States,Mobile,Referral,/expense-management/,Money page,18,12,1,1,0,0
+2026-06-15,United States,Desktop,Direct,/expense-management/,Money page,26,18,1,1,0,0
+2026-06-15,United States,Mobile,Direct,/expense-management/,Money page,29,20,2,1,0,0
+2026-06-15,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,89,61,6,3,2,2
+2026-06-15,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,96,64,6,3,1,0
+2026-06-15,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,20,13,1,1,1,1
+2026-06-15,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,30,20,2,1,1,1
+2026-06-15,United States,Desktop,Referral,/accounts-payable-automation/,Money page,11,7,1,1,0,0
+2026-06-15,United States,Mobile,Referral,/accounts-payable-automation/,Money page,14,10,1,0,0,0
+2026-06-15,United States,Desktop,Direct,/accounts-payable-automation/,Money page,19,13,1,0,0,0
+2026-06-15,United States,Mobile,Direct,/accounts-payable-automation/,Money page,23,15,1,1,0,0
+2026-06-15,United States,Desktop,Organic Search,/virtual-cards/,Money page,52,36,4,2,1,1
+2026-06-15,United States,Mobile,Organic Search,/virtual-cards/,Money page,73,51,5,3,1,1
+2026-06-15,United States,Desktop,Paid Search,/virtual-cards/,Money page,15,10,1,0,0,0
+2026-06-15,United States,Mobile,Paid Search,/virtual-cards/,Money page,20,13,1,1,0,0
+2026-06-15,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,0,0,0,0
+2026-06-15,United States,Mobile,Referral,/virtual-cards/,Money page,8,5,1,1,0,0
+2026-06-15,United States,Desktop,Direct,/virtual-cards/,Money page,13,9,1,1,0,0
+2026-06-15,United States,Mobile,Direct,/virtual-cards/,Money page,15,10,1,0,0,0
+2026-06-15,United States,Desktop,Organic Search,/spend-management/,Money page,47,31,3,1,1,0
+2026-06-15,United States,Mobile,Organic Search,/spend-management/,Money page,61,43,4,2,1,1
+2026-06-15,United States,Desktop,Paid Search,/spend-management/,Money page,13,9,1,0,0,0
+2026-06-15,United States,Mobile,Paid Search,/spend-management/,Money page,16,11,1,1,0,0
+2026-06-15,United States,Desktop,Referral,/spend-management/,Money page,6,4,0,0,0,0
+2026-06-15,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-06-15,United States,Desktop,Direct,/spend-management/,Money page,8,6,1,1,0,0
+2026-06-15,United States,Mobile,Direct,/spend-management/,Money page,13,9,1,1,0,0
+2026-06-15,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,340,182,3,1,0,0
+2026-06-15,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,388,223,3,1,0,0
+2026-06-15,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,88,50,1,1,0,0
+2026-06-15,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,109,59,1,1,0,0
+2026-06-15,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,44,26,0,0,0,0
+2026-06-15,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,45,23,0,0,0,0
+2026-06-15,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,65,38,0,0,0,0
+2026-06-15,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,77,44,1,1,0,0
+2026-06-15,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,381,215,3,2,1,1
+2026-06-15,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,496,282,4,2,0,0
+2026-06-15,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,94,55,1,1,0,0
+2026-06-15,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,145,85,1,1,0,0
+2026-06-15,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,48,26,0,0,0,0
+2026-06-15,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,55,31,0,0,0,0
+2026-06-15,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,83,49,1,1,0,0
+2026-06-15,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,108,62,1,1,0,0
+2026-06-22,United States,Desktop,Organic Search,/corporate-cards/,Money page,143,102,8,4,1,1
+2026-06-22,United States,Mobile,Organic Search,/corporate-cards/,Money page,159,113,10,0,1,1
+2026-06-22,United States,Desktop,Paid Search,/corporate-cards/,Money page,41,27,3,2,1,1
+2026-06-22,United States,Mobile,Paid Search,/corporate-cards/,Money page,46,33,3,2,1,0
+2026-06-22,United States,Desktop,Referral,/corporate-cards/,Money page,16,11,1,0,0,0
+2026-06-22,United States,Mobile,Referral,/corporate-cards/,Money page,23,16,1,1,0,0
+2026-06-22,United States,Desktop,Direct,/corporate-cards/,Money page,34,24,2,1,1,1
+2026-06-22,United States,Mobile,Direct,/corporate-cards/,Money page,42,29,3,2,1,1
+2026-06-22,United States,Desktop,Organic Search,/business-credit-cards/,Money page,50,32,4,2,1,1
+2026-06-22,United States,Mobile,Organic Search,/business-credit-cards/,Money page,61,43,4,2,1,1
+2026-06-22,United States,Desktop,Paid Search,/business-credit-cards/,Money page,14,10,1,0,0,0
+2026-06-22,United States,Mobile,Paid Search,/business-credit-cards/,Money page,18,13,1,1,0,0
+2026-06-22,United States,Desktop,Referral,/business-credit-cards/,Money page,7,5,0,0,0,0
+2026-06-22,United States,Mobile,Referral,/business-credit-cards/,Money page,8,6,0,0,0,0
+2026-06-22,United States,Desktop,Direct,/business-credit-cards/,Money page,12,9,1,1,0,0
+2026-06-22,United States,Mobile,Direct,/business-credit-cards/,Money page,15,11,1,0,0,0
+2026-06-22,United States,Desktop,Organic Search,/expense-management/,Money page,107,70,7,4,2,2
+2026-06-22,United States,Mobile,Organic Search,/expense-management/,Money page,155,106,9,5,2,2
+2026-06-22,United States,Desktop,Paid Search,/expense-management/,Money page,29,21,2,1,1,1
+2026-06-22,United States,Mobile,Paid Search,/expense-management/,Money page,42,28,3,2,1,1
+2026-06-22,United States,Desktop,Referral,/expense-management/,Money page,15,10,1,1,0,0
+2026-06-22,United States,Mobile,Referral,/expense-management/,Money page,20,13,1,0,0,0
+2026-06-22,United States,Desktop,Direct,/expense-management/,Money page,25,16,1,0,0,0
+2026-06-22,United States,Mobile,Direct,/expense-management/,Money page,29,20,2,1,0,0
+2026-06-22,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,77,55,5,2,1,0
+2026-06-22,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,116,78,8,4,1,1
+2026-06-22,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,22,15,1,1,1,1
+2026-06-22,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,28,18,2,1,1,1
+2026-06-22,United States,Desktop,Referral,/accounts-payable-automation/,Money page,11,8,1,1,0,0
+2026-06-22,United States,Mobile,Referral,/accounts-payable-automation/,Money page,13,9,1,1,0,0
+2026-06-22,United States,Desktop,Direct,/accounts-payable-automation/,Money page,18,12,1,0,0,0
+2026-06-22,United States,Mobile,Direct,/accounts-payable-automation/,Money page,25,16,1,0,0,0
+2026-06-22,United States,Desktop,Organic Search,/virtual-cards/,Money page,53,36,3,2,1,1
+2026-06-22,United States,Mobile,Organic Search,/virtual-cards/,Money page,72,46,5,3,1,1
+2026-06-22,United States,Desktop,Paid Search,/virtual-cards/,Money page,16,11,1,1,1,1
+2026-06-22,United States,Mobile,Paid Search,/virtual-cards/,Money page,19,12,1,0,0,0
+2026-06-22,United States,Desktop,Referral,/virtual-cards/,Money page,8,5,1,0,0,0
+2026-06-22,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,0,0,0
+2026-06-22,United States,Desktop,Direct,/virtual-cards/,Money page,13,9,1,0,0,0
+2026-06-22,United States,Mobile,Direct,/virtual-cards/,Money page,16,11,1,1,0,0
+2026-06-22,United States,Desktop,Organic Search,/spend-management/,Money page,39,27,3,2,1,1
+2026-06-22,United States,Mobile,Organic Search,/spend-management/,Money page,49,35,3,2,0,0
+2026-06-22,United States,Desktop,Paid Search,/spend-management/,Money page,11,8,1,0,0,0
+2026-06-22,United States,Mobile,Paid Search,/spend-management/,Money page,15,10,1,1,0,0
+2026-06-22,United States,Desktop,Referral,/spend-management/,Money page,5,3,0,0,0,0
+2026-06-22,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-06-22,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,1,0,0
+2026-06-22,United States,Mobile,Direct,/spend-management/,Money page,13,9,1,1,0,0
+2026-06-22,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,318,179,3,2,0,0
+2026-06-22,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,420,221,4,2,0,0
+2026-06-22,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,79,46,1,1,0,0
+2026-06-22,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,121,69,1,0,0,0
+2026-06-22,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,45,26,0,0,0,0
+2026-06-22,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,56,30,0,0,0,0
+2026-06-22,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,76,43,1,1,0,0
+2026-06-22,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,89,52,1,1,0,0
+2026-06-22,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,344,192,3,2,0,0
+2026-06-22,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,529,292,4,2,0,0
+2026-06-22,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,106,56,1,0,0,0
+2026-06-22,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,147,83,1,1,0,0
+2026-06-22,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,44,26,0,0,0,0
+2026-06-22,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,66,38,1,1,0,0
+2026-06-22,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,89,52,1,1,0,0
+2026-06-22,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,98,53,1,1,0,0
+2026-06-29,United States,Desktop,Organic Search,/corporate-cards/,Money page,152,104,10,6,1,1
+2026-06-29,United States,Mobile,Organic Search,/corporate-cards/,Money page,163,109,12,0,1,1
+2026-06-29,United States,Desktop,Paid Search,/corporate-cards/,Money page,41,27,2,1,1,1
+2026-06-29,United States,Mobile,Paid Search,/corporate-cards/,Money page,45,30,3,2,1,1
+2026-06-29,United States,Desktop,Referral,/corporate-cards/,Money page,19,13,1,1,1,1
+2026-06-29,United States,Mobile,Referral,/corporate-cards/,Money page,21,15,1,1,0,0
+2026-06-29,United States,Desktop,Direct,/corporate-cards/,Money page,29,21,2,1,0,0
+2026-06-29,United States,Mobile,Direct,/corporate-cards/,Money page,41,29,2,1,1,1
+2026-06-29,United States,Desktop,Organic Search,/business-credit-cards/,Money page,56,37,4,2,1,1
+2026-06-29,United States,Mobile,Organic Search,/business-credit-cards/,Money page,72,50,5,3,1,1
+2026-06-29,United States,Desktop,Paid Search,/business-credit-cards/,Money page,14,10,1,1,0,0
+2026-06-29,United States,Mobile,Paid Search,/business-credit-cards/,Money page,16,11,1,1,0,0
+2026-06-29,United States,Desktop,Referral,/business-credit-cards/,Money page,6,4,0,0,0,0
+2026-06-29,United States,Mobile,Referral,/business-credit-cards/,Money page,9,6,1,0,0,0
+2026-06-29,United States,Desktop,Direct,/business-credit-cards/,Money page,11,7,1,1,0,0
+2026-06-29,United States,Mobile,Direct,/business-credit-cards/,Money page,14,10,1,1,0,0
+2026-06-29,United States,Desktop,Organic Search,/expense-management/,Money page,117,82,7,4,2,2
+2026-06-29,United States,Mobile,Organic Search,/expense-management/,Money page,149,100,10,6,2,2
+2026-06-29,United States,Desktop,Paid Search,/expense-management/,Money page,32,21,2,1,1,1
+2026-06-29,United States,Mobile,Paid Search,/expense-management/,Money page,44,29,3,1,1,1
+2026-06-29,United States,Desktop,Referral,/expense-management/,Money page,16,11,1,1,0,0
+2026-06-29,United States,Mobile,Referral,/expense-management/,Money page,18,13,1,1,0,0
+2026-06-29,United States,Desktop,Direct,/expense-management/,Money page,27,17,2,1,1,1
+2026-06-29,United States,Mobile,Direct,/expense-management/,Money page,29,19,2,1,0,0
+2026-06-29,United States,Desktop,Organic Search,/accounts-payable-automation/,Money page,90,64,6,4,1,0
+2026-06-29,United States,Mobile,Organic Search,/accounts-payable-automation/,Money page,105,72,6,3,1,1
+2026-06-29,United States,Desktop,Paid Search,/accounts-payable-automation/,Money page,21,14,1,1,1,1
+2026-06-29,United States,Mobile,Paid Search,/accounts-payable-automation/,Money page,30,20,2,1,1,1
+2026-06-29,United States,Desktop,Referral,/accounts-payable-automation/,Money page,10,7,1,1,0,0
+2026-06-29,United States,Mobile,Referral,/accounts-payable-automation/,Money page,14,9,1,1,0,0
+2026-06-29,United States,Desktop,Direct,/accounts-payable-automation/,Money page,19,14,1,1,0,0
+2026-06-29,United States,Mobile,Direct,/accounts-payable-automation/,Money page,22,15,1,1,0,0
+2026-06-29,United States,Desktop,Organic Search,/virtual-cards/,Money page,57,37,3,2,1,1
+2026-06-29,United States,Mobile,Organic Search,/virtual-cards/,Money page,79,52,6,3,1,1
+2026-06-29,United States,Desktop,Paid Search,/virtual-cards/,Money page,14,10,1,1,0,0
+2026-06-29,United States,Mobile,Paid Search,/virtual-cards/,Money page,19,12,1,1,0,0
+2026-06-29,United States,Desktop,Referral,/virtual-cards/,Money page,7,5,0,0,0,0
+2026-06-29,United States,Mobile,Referral,/virtual-cards/,Money page,9,6,1,1,0,0
+2026-06-29,United States,Desktop,Direct,/virtual-cards/,Money page,11,7,1,0,0,0
+2026-06-29,United States,Mobile,Direct,/virtual-cards/,Money page,16,11,1,0,0,0
+2026-06-29,United States,Desktop,Organic Search,/spend-management/,Money page,44,30,2,1,1,1
+2026-06-29,United States,Mobile,Organic Search,/spend-management/,Money page,56,38,3,2,1,1
+2026-06-29,United States,Desktop,Paid Search,/spend-management/,Money page,12,8,1,1,0,0
+2026-06-29,United States,Mobile,Paid Search,/spend-management/,Money page,17,12,1,0,0,0
+2026-06-29,United States,Desktop,Referral,/spend-management/,Money page,5,4,0,0,0,0
+2026-06-29,United States,Mobile,Referral,/spend-management/,Money page,7,5,0,0,0,0
+2026-06-29,United States,Desktop,Direct,/spend-management/,Money page,9,6,1,0,0,0
+2026-06-29,United States,Mobile,Direct,/spend-management/,Money page,13,9,1,1,0,0
+2026-06-29,United States,Desktop,Organic Search,/blog/corporate-card-policy-template/,Blog,297,160,2,1,0,0
+2026-06-29,United States,Mobile,Organic Search,/blog/corporate-card-policy-template/,Blog,391,230,3,2,0,0
+2026-06-29,United States,Desktop,Paid Search,/blog/corporate-card-policy-template/,Blog,89,48,1,0,0,0
+2026-06-29,United States,Mobile,Paid Search,/blog/corporate-card-policy-template/,Blog,106,62,1,1,0,0
+2026-06-29,United States,Desktop,Referral,/blog/corporate-card-policy-template/,Blog,43,23,0,0,0,0
+2026-06-29,United States,Mobile,Referral,/blog/corporate-card-policy-template/,Blog,48,29,0,0,0,0
+2026-06-29,United States,Desktop,Direct,/blog/corporate-card-policy-template/,Blog,66,35,1,1,0,0
+2026-06-29,United States,Mobile,Direct,/blog/corporate-card-policy-template/,Blog,83,46,1,1,0,0
+2026-06-29,United States,Desktop,Organic Search,/blog/what-is-a-corporate-card/,Blog,414,239,3,2,1,1
+2026-06-29,United States,Mobile,Organic Search,/blog/what-is-a-corporate-card/,Blog,496,294,4,2,1,1
+2026-06-29,United States,Desktop,Paid Search,/blog/what-is-a-corporate-card/,Blog,113,64,1,1,0,0
+2026-06-29,United States,Mobile,Paid Search,/blog/what-is-a-corporate-card/,Blog,120,69,1,0,0,0
+2026-06-29,United States,Desktop,Referral,/blog/what-is-a-corporate-card/,Blog,45,27,0,0,0,0
+2026-06-29,United States,Mobile,Referral,/blog/what-is-a-corporate-card/,Blog,58,31,0,0,0,0
+2026-06-29,United States,Desktop,Direct,/blog/what-is-a-corporate-card/,Blog,79,43,1,0,0,0
+2026-06-29,United States,Mobile,Direct,/blog/what-is-a-corporate-card/,Blog,104,59,1,1,0,0

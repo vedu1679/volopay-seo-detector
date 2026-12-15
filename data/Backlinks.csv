@@ -1,0 +1,9 @@
+brand,domain,page,DR,page_ref_domains,dofollow_RD,topical_RD,new_RD_90d,lost_RD_90d,role
+Volopay,volopay.com,/corporate-cards/,69,21,17,8,3,5,Target page
+Ramp,ramp.com,/corporate-cards/,86,184,161,72,19,8,SERP competitor
+Brex,brex.com,/product/corporate-card/,84,236,208,91,22,11,SERP competitor
+BILL,bill.com,/product/spend-expense/corporate-card/,83,97,82,41,12,7,SERP competitor
+Airbase,airbase.com,/corporate-cards/,73,78,65,35,10,6,SERP competitor
+Navan,navan.com,/corporate-card/,77,64,53,29,8,9,SERP competitor
+Volopay,volopay.com,/expense-management/,69,86,72,33,11,4,Internal benchmark
+Volopay,volopay.com,/accounts-payable-automation/,69,59,48,25,8,3,Internal benchmark

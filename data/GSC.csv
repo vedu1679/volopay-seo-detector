@@ -1,0 +1,677 @@
+week_start,country,device,page,query,cluster,intent,clicks,impressions,avg_position
+2026-04-06,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,832,13.1
+2026-04-06,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,9,1087,13.5
+2026-04-06,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,320,12.6
+2026-04-06,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,428,12.9
+2026-04-06,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,9,454,9.4
+2026-04-06,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,13,596,9.6
+2026-04-06,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,4,182,9.4
+2026-04-06,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,4,242,10
+2026-04-06,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,9,975,14.9
+2026-04-06,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1279,15.7
+2026-04-06,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,3,354,14.8
+2026-04-06,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,504,15.8
+2026-04-06,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,10,729,13.6
+2026-04-06,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,15,944,14.1
+2026-04-06,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,303,13.5
+2026-04-06,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,5,389,13.4
+2026-04-06,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,237,11.2
+2026-04-06,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,352,11.2
+2026-04-06,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,97,11.2
+2026-04-06,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,129,11.5
+2026-04-06,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,128,7.5
+2026-04-06,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,172,8.1
+2026-04-06,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,52,7.3
+2026-04-06,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,70,7.8
+2026-04-06,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,17,524,6.6
+2026-04-06,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,29,761,7.4
+2026-04-06,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,215,6.5
+2026-04-06,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,9,297,7.2
+2026-04-06,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,18,470,8.3
+2026-04-06,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,24,625,8.6
+2026-04-06,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,5,172,8.6
+2026-04-06,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,8,241,9
+2026-04-06,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,71,882,3.7
+2026-04-06,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,82,1148,3.9
+2026-04-06,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,22,352,3.5
+2026-04-06,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,29,472,4.1
+2026-04-06,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,84,1054,4
+2026-04-06,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,106,1409,4.7
+2026-04-06,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,31,444,4.4
+2026-04-06,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,36,590,4.7
+2026-04-06,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,400,14.7
+2026-04-06,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,7,536,14.8
+2026-04-06,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,149,14.5
+2026-04-06,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,204,15
+2026-04-06,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,532,18.1
+2026-04-06,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,706,18.6
+2026-04-06,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,207,18.2
+2026-04-06,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,261,18.5
+2026-04-06,United States,Desktop,/,volopay,Brand,Navigational,136,484,1.1
+2026-04-06,United States,Mobile,/,volopay,Brand,Navigational,96,640,1.7
+2026-04-06,Other,Desktop,/,volopay,Brand,Navigational,57,188,1
+2026-04-06,Other,Mobile,/,volopay,Brand,Navigational,72,236,1.2
+2026-04-13,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,811,12.9
+2026-04-13,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,10,1045,13
+2026-04-13,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,330,12.8
+2026-04-13,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,427,13.3
+2026-04-13,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,10,500,9.4
+2026-04-13,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,12,603,9.8
+2026-04-13,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,184,9.5
+2026-04-13,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,230,10.3
+2026-04-13,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,959,15.1
+2026-04-13,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,7,1317,15.5
+2026-04-13,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,374,15.5
+2026-04-13,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,524,15.5
+2026-04-13,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,10,774,13.3
+2026-04-13,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,13,989,13.5
+2026-04-13,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,300,13.5
+2026-04-13,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,5,378,13.9
+2026-04-13,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,265,11
+2026-04-13,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,334,11.6
+2026-04-13,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,106,11.2
+2026-04-13,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,136,11.8
+2026-04-13,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,136,7.6
+2026-04-13,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,7,173,7.5
+2026-04-13,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,49,7.4
+2026-04-13,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,69,7.7
+2026-04-13,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,18,548,7.1
+2026-04-13,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,25,769,7.1
+2026-04-13,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,211,7
+2026-04-13,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,9,287,7
+2026-04-13,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,17,449,8.7
+2026-04-13,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,25,641,8.7
+2026-04-13,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,181,8
+2026-04-13,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,233,8.5
+2026-04-13,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,74,921,3.6
+2026-04-13,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,91,1194,4
+2026-04-13,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,24,361,3.3
+2026-04-13,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,32,496,4.1
+2026-04-13,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,86,1070,4.2
+2026-04-13,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,105,1539,4.6
+2026-04-13,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,31,457,3.8
+2026-04-13,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,38,609,4.3
+2026-04-13,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,390,14.1
+2026-04-13,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,8,534,14.7
+2026-04-13,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,153,14.5
+2026-04-13,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,211,14.4
+2026-04-13,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,544,18.5
+2026-04-13,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,722,18.2
+2026-04-13,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,2,220,18.1
+2026-04-13,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,277,18.8
+2026-04-13,United States,Desktop,/,volopay,Brand,Navigational,153,498,1
+2026-04-13,United States,Mobile,/,volopay,Brand,Navigational,93,653,1.8
+2026-04-13,Other,Desktop,/,volopay,Brand,Navigational,54,178,1.2
+2026-04-13,Other,Mobile,/,volopay,Brand,Navigational,70,233,1.4
+2026-04-20,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,858,12.3
+2026-04-20,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,9,1102,13.2
+2026-04-20,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,329,12.2
+2026-04-20,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,411,13
+2026-04-20,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,10,484,9.7
+2026-04-20,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,645,10.2
+2026-04-20,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,184,9.6
+2026-04-20,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,256,9.9
+2026-04-20,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,1001,15.2
+2026-04-20,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1272,15.9
+2026-04-20,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,399,15.3
+2026-04-20,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,503,15.8
+2026-04-20,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,10,734,13.4
+2026-04-20,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,16,1069,13.8
+2026-04-20,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,296,13.4
+2026-04-20,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,5,383,13.7
+2026-04-20,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,250,11
+2026-04-20,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,334,11.2
+2026-04-20,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,101,11
+2026-04-20,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,139,11.4
+2026-04-20,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,137,7.3
+2026-04-20,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,174,7.5
+2026-04-20,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,53,7.1
+2026-04-20,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,73,7.6
+2026-04-20,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,20,608,6.6
+2026-04-20,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,25,791,7
+2026-04-20,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,7,227,6.6
+2026-04-20,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,10,304,7.2
+2026-04-20,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,16,470,8.2
+2026-04-20,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,21,629,8.3
+2026-04-20,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,174,8
+2026-04-20,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,243,8.4
+2026-04-20,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,73,881,3.7
+2026-04-20,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,84,1191,3.9
+2026-04-20,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,24,342,3.7
+2026-04-20,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,34,503,3.6
+2026-04-20,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,94,1172,4.1
+2026-04-20,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,116,1439,4.3
+2026-04-20,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,26,422,3.8
+2026-04-20,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,44,602,4.2
+2026-04-20,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,393,13.9
+2026-04-20,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,8,581,14.3
+2026-04-20,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,169,14.1
+2026-04-20,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,205,14.8
+2026-04-20,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,5,572,17.9
+2026-04-20,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,731,18
+2026-04-20,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,2,220,18
+2026-04-20,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,295,18.6
+2026-04-20,United States,Desktop,/,volopay,Brand,Navigational,152,455,1.2
+2026-04-20,United States,Mobile,/,volopay,Brand,Navigational,80,619,1.7
+2026-04-20,Other,Desktop,/,volopay,Brand,Navigational,54,191,1
+2026-04-20,Other,Mobile,/,volopay,Brand,Navigational,71,240,1.2
+2026-04-27,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,787,12.7
+2026-04-27,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,9,1111,12.5
+2026-04-27,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,339,12.3
+2026-04-27,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,432,12.6
+2026-04-27,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,10,481,9.5
+2026-04-27,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,13,642,10
+2026-04-27,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,4,186,9.7
+2026-04-27,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,255,9.9
+2026-04-27,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,931,15.4
+2026-04-27,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1268,15.7
+2026-04-27,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,370,15.6
+2026-04-27,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,534,15.9
+2026-04-27,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,11,778,13.4
+2026-04-27,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,14,1032,13.5
+2026-04-27,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,308,13.5
+2026-04-27,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,5,370,13.7
+2026-04-27,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,262,11
+2026-04-27,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,329,11.6
+2026-04-27,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,98,11.1
+2026-04-27,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,134,11.4
+2026-04-27,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,129,7
+2026-04-27,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,7,176,7.4
+2026-04-27,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,51,7.1
+2026-04-27,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,69,7.7
+2026-04-27,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,22,554,6.3
+2026-04-27,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,23,720,7.2
+2026-04-27,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,211,6.4
+2026-04-27,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,9,310,7.1
+2026-04-27,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,17,472,8
+2026-04-27,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,21,646,8.8
+2026-04-27,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,5,171,8.3
+2026-04-27,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,241,8.3
+2026-04-27,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,73,932,3.7
+2026-04-27,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,103,1235,4.1
+2026-04-27,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,22,364,3.9
+2026-04-27,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,29,479,4.1
+2026-04-27,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,90,1077,4
+2026-04-27,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,131,1593,4.6
+2026-04-27,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,30,453,4
+2026-04-27,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,40,612,4.4
+2026-04-27,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,407,14.4
+2026-04-27,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,8,540,14.7
+2026-04-27,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,169,14.4
+2026-04-27,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,3,225,14.2
+2026-04-27,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,565,18
+2026-04-27,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,758,18.2
+2026-04-27,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,200,17.5
+2026-04-27,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,292,18.2
+2026-04-27,United States,Desktop,/,volopay,Brand,Navigational,139,461,1.4
+2026-04-27,United States,Mobile,/,volopay,Brand,Navigational,99,666,1.7
+2026-04-27,Other,Desktop,/,volopay,Brand,Navigational,57,193,1
+2026-04-27,Other,Mobile,/,volopay,Brand,Navigational,68,257,1.1
+2026-05-04,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,818,12.5
+2026-05-04,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,11,1125,12.5
+2026-05-04,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,326,12.4
+2026-05-04,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,435,12.5
+2026-05-04,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,11,481,9.6
+2026-05-04,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,13,626,9.9
+2026-05-04,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,181,9.5
+2026-05-04,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,237,10
+2026-05-04,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,4,919,15.7
+2026-05-04,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,7,1208,15.9
+2026-05-04,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,368,15.4
+2026-05-04,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,499,16.3
+2026-05-04,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,10,744,13.2
+2026-05-04,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,13,942,13.5
+2026-05-04,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,281,13.3
+2026-05-04,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,5,404,13.8
+2026-05-04,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,266,11
+2026-05-04,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,356,10.9
+2026-05-04,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,94,10.9
+2026-05-04,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,138,11.3
+2026-05-04,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,127,6.8
+2026-05-04,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,175,7.7
+2026-05-04,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,53,6.8
+2026-05-04,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,64,7.5
+2026-05-04,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,18,562,6.7
+2026-05-04,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,25,719,7
+2026-05-04,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,7,219,6.7
+2026-05-04,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,9,306,7.1
+2026-05-04,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,17,443,8
+2026-05-04,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,21,582,8.3
+2026-05-04,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,172,7.9
+2026-05-04,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,8,231,8.4
+2026-05-04,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,68,892,3.3
+2026-05-04,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,87,1208,3.7
+2026-05-04,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,22,345,3.6
+2026-05-04,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,31,456,3.9
+2026-05-04,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,93,1190,3.6
+2026-05-04,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,104,1533,4.5
+2026-05-04,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,29,424,4.1
+2026-05-04,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,34,553,4.1
+2026-05-04,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,386,13.7
+2026-05-04,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,8,569,14.2
+2026-05-04,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,160,13.8
+2026-05-04,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,201,14.1
+2026-05-04,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,561,18
+2026-05-04,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,716,18.1
+2026-05-04,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,2,209,17.9
+2026-05-04,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,268,17.9
+2026-05-04,United States,Desktop,/,volopay,Brand,Navigational,146,472,1
+2026-05-04,United States,Mobile,/,volopay,Brand,Navigational,215,655,1.3
+2026-05-04,Other,Desktop,/,volopay,Brand,Navigational,57,192,1
+2026-05-04,Other,Mobile,/,volopay,Brand,Navigational,30,238,1.6
+2026-05-11,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,822,12.4
+2026-05-11,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,8,988,12.6
+2026-05-11,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,307,12.5
+2026-05-11,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,388,12.7
+2026-05-11,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,4,476,10.2
+2026-05-11,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,594,10.5
+2026-05-11,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,168,10
+2026-05-11,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,224,10.3
+2026-05-11,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,4,932,16
+2026-05-11,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,7,1314,16.3
+2026-05-11,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,370,16.1
+2026-05-11,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,486,16.2
+2026-05-11,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,11,723,13.3
+2026-05-11,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,13,970,13.8
+2026-05-11,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,297,13.2
+2026-05-11,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,5,373,13.5
+2026-05-11,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,241,10.5
+2026-05-11,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,341,10.8
+2026-05-11,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,94,10.7
+2026-05-11,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,121,11.4
+2026-05-11,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,131,7.1
+2026-05-11,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,176,7.7
+2026-05-11,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,52,7.3
+2026-05-11,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,68,7.3
+2026-05-11,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,20,570,6.6
+2026-05-11,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,24,737,6.9
+2026-05-11,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,8,220,6.6
+2026-05-11,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,10,294,7
+2026-05-11,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,15,422,7.8
+2026-05-11,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,22,611,8.6
+2026-05-11,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,166,7.9
+2026-05-11,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,223,8.4
+2026-05-11,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,70,850,3.7
+2026-05-11,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,89,1105,3.7
+2026-05-11,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,24,359,3.2
+2026-05-11,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,28,470,3.6
+2026-05-11,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,83,1130,4
+2026-05-11,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,104,1448,4.2
+2026-05-11,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,32,436,4.1
+2026-05-11,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,39,536,4
+2026-05-11,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,379,14
+2026-05-11,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,8,534,14.3
+2026-05-11,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,147,13.6
+2026-05-11,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,3,209,14
+2026-05-11,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,531,17.8
+2026-05-11,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,5,654,17.7
+2026-05-11,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,196,17.3
+2026-05-11,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,280,17.6
+2026-05-11,United States,Desktop,/,volopay,Brand,Navigational,148,432,1.1
+2026-05-11,United States,Mobile,/,volopay,Brand,Navigational,74,583,1.5
+2026-05-11,Other,Desktop,/,volopay,Brand,Navigational,49,170,1.2
+2026-05-11,Other,Mobile,/,volopay,Brand,Navigational,33,242,1.5
+2026-05-18,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,795,11.9
+2026-05-18,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,10,1064,12.1
+2026-05-18,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,279,12.2
+2026-05-18,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,403,12.4
+2026-05-18,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,11,453,9.6
+2026-05-18,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,557,10.6
+2026-05-18,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,181,9.7
+2026-05-18,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,234,10.4
+2026-05-18,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,4,881,15.6
+2026-05-18,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,7,1196,16.4
+2026-05-18,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,1,333,15.9
+2026-05-18,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,463,16.2
+2026-05-18,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,11,710,13
+2026-05-18,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,15,975,13.6
+2026-05-18,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,266,12.8
+2026-05-18,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,371,13.5
+2026-05-18,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,251,10.7
+2026-05-18,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,325,11
+2026-05-18,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,88,10.5
+2026-05-18,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,121,10.9
+2026-05-18,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,127,7
+2026-05-18,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,167,7.4
+2026-05-18,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,47,6.8
+2026-05-18,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,61,7.2
+2026-05-18,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,19,500,6.7
+2026-05-18,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,25,677,6.6
+2026-05-18,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,7,199,6.6
+2026-05-18,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,7,258,6.9
+2026-05-18,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,14,422,8
+2026-05-18,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,19,573,8.6
+2026-05-18,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,5,164,8.2
+2026-05-18,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,206,8.4
+2026-05-18,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,66,802,3.3
+2026-05-18,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,87,1168,3.7
+2026-05-18,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,21,313,3.5
+2026-05-18,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,32,441,3.8
+2026-05-18,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,72,1044,3.9
+2026-05-18,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,101,1374,4.1
+2026-05-18,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,24,388,3.9
+2026-05-18,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,36,528,4.1
+2026-05-18,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,390,13.8
+2026-05-18,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,7,477,14.2
+2026-05-18,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,150,14
+2026-05-18,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,190,14
+2026-05-18,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,498,17.4
+2026-05-18,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,680,17.7
+2026-05-18,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,187,17.2
+2026-05-18,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,270,17.6
+2026-05-18,United States,Desktop,/,volopay,Brand,Navigational,124,425,1
+2026-05-18,United States,Mobile,/,volopay,Brand,Navigational,80,554,1.6
+2026-05-18,Other,Desktop,/,volopay,Brand,Navigational,41,162,1.3
+2026-05-18,Other,Mobile,/,volopay,Brand,Navigational,67,232,1.3
+2026-05-25,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,737,11.9
+2026-05-25,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,8,1007,12.2
+2026-05-25,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,276,12.1
+2026-05-25,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,358,12.1
+2026-05-25,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,10,418,10
+2026-05-25,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,534,10.2
+2026-05-25,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,1,175,10
+2026-05-25,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,229,10.4
+2026-05-25,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,856,16.1
+2026-05-25,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1103,16.4
+2026-05-25,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,1,346,16
+2026-05-25,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,478,16.4
+2026-05-25,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,9,653,13.3
+2026-05-25,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,14,930,13.5
+2026-05-25,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,253,12.8
+2026-05-25,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,356,13.5
+2026-05-25,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,234,10.9
+2026-05-25,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,324,11.1
+2026-05-25,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,86,10.9
+2026-05-25,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,114,10.9
+2026-05-25,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,118,7.3
+2026-05-25,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,165,7
+2026-05-25,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,48,7.2
+2026-05-25,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,59,7.3
+2026-05-25,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,19,490,6
+2026-05-25,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,26,716,6.5
+2026-05-25,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,7,204,6.3
+2026-05-25,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,8,248,6.6
+2026-05-25,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,14,396,7.7
+2026-05-25,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,17,533,7.9
+2026-05-25,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,4,157,7.8
+2026-05-25,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,210,8.4
+2026-05-25,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,64,836,3.6
+2026-05-25,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,84,1068,3.6
+2026-05-25,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,20,308,3.6
+2026-05-25,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,28,432,4
+2026-05-25,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,75,1078,3.6
+2026-05-25,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,106,1371,4.2
+2026-05-25,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,26,381,4.2
+2026-05-25,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,33,530,4.3
+2026-05-25,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,365,13.3
+2026-05-25,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,8,499,13.8
+2026-05-25,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,150,13.2
+2026-05-25,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,181,14.1
+2026-05-25,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,464,17
+2026-05-25,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,5,638,17.4
+2026-05-25,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,191,17.3
+2026-05-25,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,258,17.2
+2026-05-25,United States,Desktop,/,volopay,Brand,Navigational,140,431,1
+2026-05-25,United States,Mobile,/,volopay,Brand,Navigational,184,559,1.4
+2026-05-25,Other,Desktop,/,volopay,Brand,Navigational,44,173,1
+2026-05-25,Other,Mobile,/,volopay,Brand,Navigational,61,221,1.1
+2026-06-01,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,734,11.9
+2026-06-01,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,9,981,12.4
+2026-06-01,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,289,11.8
+2026-06-01,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,363,12.2
+2026-06-01,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,8,396,9.9
+2026-06-01,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,6,568,10.2
+2026-06-01,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,165,10
+2026-06-01,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,1,206,10.3
+2026-06-01,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,4,847,15.9
+2026-06-01,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,1075,16.4
+2026-06-01,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,1,321,16.5
+2026-06-01,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,457,16.5
+2026-06-01,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,9,645,12.8
+2026-06-01,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,13,891,13
+2026-06-01,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,253,12.9
+2026-06-01,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,335,13.5
+2026-06-01,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,221,10.4
+2026-06-01,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,299,10.8
+2026-06-01,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,91,10.5
+2026-06-01,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,118,11.2
+2026-06-01,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,120,6.7
+2026-06-01,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,5,163,7.4
+2026-06-01,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,46,6.9
+2026-06-01,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,62,7.1
+2026-06-01,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,20,528,6.7
+2026-06-01,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,22,702,6.4
+2026-06-01,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,202,6.6
+2026-06-01,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,7,253,6.5
+2026-06-01,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,15,381,8
+2026-06-01,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,19,551,7.9
+2026-06-01,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,5,159,7.9
+2026-06-01,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,206,8
+2026-06-01,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,60,788,3.4
+2026-06-01,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,71,1039,3.6
+2026-06-01,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,21,302,3.6
+2026-06-01,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,26,400,4.1
+2026-06-01,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,82,1032,3.6
+2026-06-01,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,95,1294,4.2
+2026-06-01,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,26,388,4.1
+2026-06-01,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,39,542,4.1
+2026-06-01,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,377,13.6
+2026-06-01,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,7,482,13.7
+2026-06-01,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,139,13.2
+2026-06-01,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,192,13.4
+2026-06-01,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,478,16.6
+2026-06-01,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,6,638,17.6
+2026-06-01,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,175,17
+2026-06-01,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,256,17.6
+2026-06-01,United States,Desktop,/,volopay,Brand,Navigational,124,415,1.3
+2026-06-01,United States,Mobile,/,volopay,Brand,Navigational,73,553,1.6
+2026-06-01,Other,Desktop,/,volopay,Brand,Navigational,44,171,1
+2026-06-01,Other,Mobile,/,volopay,Brand,Navigational,64,216,1.1
+2026-06-08,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,753,11.9
+2026-06-08,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,8,913,12
+2026-06-08,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,283,11.6
+2026-06-08,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,378,12
+2026-06-08,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,4,419,10.3
+2026-06-08,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,548,10.6
+2026-06-08,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,163,9.8
+2026-06-08,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,1,207,10.3
+2026-06-08,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,902,16.1
+2026-06-08,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1089,16.7
+2026-06-08,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,341,16.7
+2026-06-08,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,429,16.7
+2026-06-08,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,8,642,12.8
+2026-06-08,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,12,857,13.5
+2026-06-08,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,243,13.2
+2026-06-08,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,341,13.1
+2026-06-08,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,231,10.8
+2026-06-08,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,307,11.1
+2026-06-08,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,90,10.5
+2026-06-08,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,112,10.7
+2026-06-08,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,115,6.8
+2026-06-08,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,158,7.1
+2026-06-08,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,45,7.1
+2026-06-08,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,59,7.2
+2026-06-08,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,17,499,6.6
+2026-06-08,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,24,650,6.7
+2026-06-08,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,5,182,6.2
+2026-06-08,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,8,262,6.3
+2026-06-08,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,15,395,8
+2026-06-08,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,18,548,8.1
+2026-06-08,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,163,7.9
+2026-06-08,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,215,7.9
+2026-06-08,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,64,825,3.3
+2026-06-08,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,74,1055,4.1
+2026-06-08,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,21,309,3.6
+2026-06-08,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,29,422,3.5
+2026-06-08,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,71,957,3.9
+2026-06-08,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,101,1375,4.2
+2026-06-08,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,25,391,4.1
+2026-06-08,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,33,490,4
+2026-06-08,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,359,13.4
+2026-06-08,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,494,13.8
+2026-06-08,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,132,13
+2026-06-08,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,180,13.5
+2026-06-08,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,452,16.8
+2026-06-08,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,5,624,17.3
+2026-06-08,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,193,16.4
+2026-06-08,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,247,17.4
+2026-06-08,United States,Desktop,/,volopay,Brand,Navigational,126,405,1.4
+2026-06-08,United States,Mobile,/,volopay,Brand,Navigational,185,561,1.2
+2026-06-08,Other,Desktop,/,volopay,Brand,Navigational,37,152,1
+2026-06-08,Other,Mobile,/,volopay,Brand,Navigational,26,216,1.5
+2026-06-15,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,7,708,11.5
+2026-06-15,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,9,915,12.2
+2026-06-15,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,297,11.2
+2026-06-15,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,360,11.8
+2026-06-15,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,8,414,9.9
+2026-06-15,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,568,10.2
+2026-06-15,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,1,157,10.2
+2026-06-15,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,222,10.3
+2026-06-15,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,4,897,16.5
+2026-06-15,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1212,17
+2026-06-15,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,1,345,16.6
+2026-06-15,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,463,16.5
+2026-06-15,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,10,699,12.6
+2026-06-15,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,14,927,13.4
+2026-06-15,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,259,13
+2026-06-15,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,338,13.2
+2026-06-15,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,217,10.6
+2026-06-15,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,304,10.4
+2026-06-15,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,84,10.5
+2026-06-15,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,125,10.7
+2026-06-15,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,114,6.6
+2026-06-15,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,160,7.3
+2026-06-15,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,45,7.1
+2026-06-15,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,63,6.7
+2026-06-15,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,17,495,6
+2026-06-15,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,23,668,6.4
+2026-06-15,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,191,6.4
+2026-06-15,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,8,264,6.2
+2026-06-15,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,13,391,7.8
+2026-06-15,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,21,547,8.2
+2026-06-15,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,5,160,8
+2026-06-15,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,201,8.2
+2026-06-15,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,65,838,3.1
+2026-06-15,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,79,1104,3.8
+2026-06-15,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,19,299,3.2
+2026-06-15,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,27,400,3.7
+2026-06-15,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,79,954,3.7
+2026-06-15,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,98,1333,4.2
+2026-06-15,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,23,374,4
+2026-06-15,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,35,490,3.9
+2026-06-15,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,376,12.9
+2026-06-15,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,7,486,13.6
+2026-06-15,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,142,13.1
+2026-06-15,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,181,13.8
+2026-06-15,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,487,16.5
+2026-06-15,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,5,633,16.6
+2026-06-15,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,177,16.9
+2026-06-15,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,250,17.1
+2026-06-15,United States,Desktop,/,volopay,Brand,Navigational,122,402,1.1
+2026-06-15,United States,Mobile,/,volopay,Brand,Navigational,81,564,1.5
+2026-06-15,Other,Desktop,/,volopay,Brand,Navigational,46,155,1
+2026-06-15,Other,Mobile,/,volopay,Brand,Navigational,64,214,1.1
+2026-06-22,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,6,722,11.6
+2026-06-22,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,9,1002,11.5
+2026-06-22,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,305,11.6
+2026-06-22,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,377,11.6
+2026-06-22,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,4,429,10
+2026-06-22,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,587,10.6
+2026-06-22,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,3,159,9.9
+2026-06-22,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,229,10.3
+2026-06-22,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,4,906,16.6
+2026-06-22,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1160,16.7
+2026-06-22,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,1,332,16.8
+2026-06-22,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,460,16.8
+2026-06-22,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,9,650,12.5
+2026-06-22,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,14,931,13.4
+2026-06-22,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,3,278,12.7
+2026-06-22,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,361,13.5
+2026-06-22,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,228,10.5
+2026-06-22,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,305,10.8
+2026-06-22,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,92,10.3
+2026-06-22,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,123,10.5
+2026-06-22,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,114,6.5
+2026-06-22,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,164,7
+2026-06-22,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,1,45,6.4
+2026-06-22,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,60,6.8
+2026-06-22,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,18,527,6.4
+2026-06-22,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,26,705,6.6
+2026-06-22,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,200,5.9
+2026-06-22,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,8,266,6.7
+2026-06-22,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,15,415,7.5
+2026-06-22,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,20,562,7.8
+2026-06-22,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,5,159,8
+2026-06-22,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,219,7.9
+2026-06-22,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,61,816,3.7
+2026-06-22,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,83,1055,4
+2026-06-22,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,21,320,3.2
+2026-06-22,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,27,446,4
+2026-06-22,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,73,994,3.7
+2026-06-22,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,108,1358,3.7
+2026-06-22,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,27,411,3.8
+2026-06-22,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,33,541,3.8
+2026-06-22,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,5,376,13.1
+2026-06-22,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,7,500,13.1
+2026-06-22,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,138,12.8
+2026-06-22,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,182,13.6
+2026-06-22,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,463,16.1
+2026-06-22,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,5,632,17.1
+2026-06-22,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,183,16.7
+2026-06-22,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,261,16.9
+2026-06-22,United States,Desktop,/,volopay,Brand,Navigational,142,453,1
+2026-06-22,United States,Mobile,/,volopay,Brand,Navigational,170,584,1.1
+2026-06-22,Other,Desktop,/,volopay,Brand,Navigational,45,173,1.3
+2026-06-22,Other,Mobile,/,volopay,Brand,Navigational,68,233,1.3
+2026-06-29,United States,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,6,761,11.1
+2026-06-29,United States,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,10,1012,11.4
+2026-06-29,Other,Desktop,/corporate-cards/,corporate cards,Corporate cards,Commercial,2,294,11.3
+2026-06-29,Other,Mobile,/corporate-cards/,corporate cards,Corporate cards,Commercial,3,389,11.6
+2026-06-29,United States,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,10,448,10
+2026-06-29,United States,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,5,607,10.6
+2026-06-29,Other,Desktop,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,1,162,10.6
+2026-06-29,Other,Mobile,/corporate-cards/,corporate cards for business,Corporate cards,Commercial,2,217,10.4
+2026-06-29,United States,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,5,865,16.7
+2026-06-29,United States,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,6,1218,17.1
+2026-06-29,Other,Desktop,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,371,16.5
+2026-06-29,Other,Mobile,/corporate-cards/,business credit cards,Business credit cards,Commercial,2,465,16.9
+2026-06-29,United States,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,10,698,13
+2026-06-29,United States,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,12,947,13.2
+2026-06-29,Other,Desktop,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,274,13
+2026-06-29,Other,Mobile,/business-credit-cards/,business credit cards,Business credit cards,Commercial,4,372,13.4
+2026-06-29,United States,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,2,228,10.5
+2026-06-29,United States,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,3,329,10.2
+2026-06-29,Other,Desktop,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,97,10
+2026-06-29,Other,Mobile,/corporate-cards/,corporate card management,Corporate cards,Commercial,1,119,10.8
+2026-06-29,United States,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,4,121,6.6
+2026-06-29,United States,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,6,158,6.8
+2026-06-29,Other,Desktop,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,49,6.8
+2026-06-29,Other,Mobile,/corporate-cards/,prepaid corporate cards,Prepaid cards,Commercial,2,61,6.6
+2026-06-29,United States,Desktop,/expense-management/,expense management software,Expense management,Commercial,16,505,6.3
+2026-06-29,United States,Mobile,/expense-management/,expense management software,Expense management,Commercial,27,724,6.7
+2026-06-29,Other,Desktop,/expense-management/,expense management software,Expense management,Commercial,6,200,6.3
+2026-06-29,Other,Mobile,/expense-management/,expense management software,Expense management,Commercial,8,286,6.6
+2026-06-29,United States,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,15,415,7.6
+2026-06-29,United States,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,22,594,7.8
+2026-06-29,Other,Desktop,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,6,175,7.7
+2026-06-29,Other,Mobile,/accounts-payable-automation/,accounts payable automation,AP automation,Commercial,7,219,7.8
+2026-06-29,United States,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,67,876,3.4
+2026-06-29,United States,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,90,1190,3.4
+2026-06-29,Other,Desktop,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,20,321,3.2
+2026-06-29,Other,Mobile,/blog/corporate-card-policy-template/,corporate card policy template,Corporate card education,Informational,26,433,3.8
+2026-06-29,United States,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,85,1105,4
+2026-06-29,United States,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,110,1356,4.3
+2026-06-29,Other,Desktop,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,31,434,3.6
+2026-06-29,Other,Mobile,/blog/what-is-a-corporate-card/,what is a corporate card,Corporate card education,Informational,36,521,4
+2026-06-29,United States,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,6,393,13.1
+2026-06-29,United States,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,7,488,13.2
+2026-06-29,Other,Desktop,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,2,151,12.9
+2026-06-29,Other,Mobile,/virtual-cards/,virtual cards for business,Virtual cards,Commercial,3,191,13.3
+2026-06-29,United States,Desktop,/spend-management/,spend management software,Spend management,Commercial,4,508,15.9
+2026-06-29,United States,Mobile,/spend-management/,spend management software,Spend management,Commercial,5,626,16.2
+2026-06-29,Other,Desktop,/spend-management/,spend management software,Spend management,Commercial,1,204,16.4
+2026-06-29,Other,Mobile,/spend-management/,spend management software,Spend management,Commercial,2,262,16.9
+2026-06-29,United States,Desktop,/,volopay,Brand,Navigational,133,455,1.1
+2026-06-29,United States,Mobile,/,volopay,Brand,Navigational,179,604,1.4
+2026-06-29,Other,Desktop,/,volopay,Brand,Navigational,42,166,1
+2026-06-29,Other,Mobile,/,volopay,Brand,Navigational,57,218,1.1

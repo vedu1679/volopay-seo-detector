@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volopay US SEO Underperformance Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Volopay US SEO Underperformance Detector</h1>
+    <p class="subtitle">
+      Pure HTML + CSS + JavaScript tool reading 7 CSV sheets (GSC, GA4, CRM, Crawl, Backlinks, Content, SERP Snapshot)
+    </p>
+    <div class="status-bar" id="data-status">Loading CSV sheets...</div>
+  </header>
+
+  <!-- Summary Cards -->
+  <section class="summary-grid">
+    <div class="card">
+      <div class="label">Pages Analyzed</div>
+      <div class="value" id="stat-pages">--</div>
+    </div>
+    <div class="card">
+      <div class="label">#1 Priority Fix</div>
+      <div class="value" id="stat-top">--</div>
+    </div>
+    <div class="card">
+      <div class="label">AI Mistakes Corrected</div>
+      <div class="value">2</div>
+    </div>
+    <div class="card">
+      <div class="label">Tracking Bugs Flagged</div>
+      <div class="value" id="stat-bugs">--</div>
+    </div>
+  </section>
+
+  <!-- Interactive Controls -->
+  <section class="card controls">
+    <div class="slider-group">
+      <label>Visibility Weight: <strong id="lbl-vis">1.0x</strong>
+        <input type="range" id="w-vis" min="0" max="2" step="0.25" value="1">
+      </label>
+      <label>Commercial Gap Weight: <strong id="lbl-comm">1.0x</strong>
+        <input type="range" id="w-comm" min="0" max="2" step="0.25" value="1">
+      </label>
+      <label>Tech &amp; Links Weight: <strong id="lbl-tech">1.0x</strong>
+        <input type="range" id="w-tech" min="0" max="2" step="0.25" value="1">
+      </label>
+      <label>Tracking Bugs Weight: <strong id="lbl-track">1.0x</strong>
+        <input type="range" id="w-track" min="0" max="2" step="0.25" value="1">
+      </label>
+    </div>
+
+    <div class="action-group">
+      <label class="checkbox-label">
+        <input type="checkbox" id="toggle-qa" checked>
+        Apply Human-QA Product &amp; Attribution Overrides
+      </label>
+      <button id="btn-export" type="button">Download Ranked CSV</button>
+      <button id="btn-reset" type="button" class="btn-secondary">Reset</button>
+    </div>
+  </section>
+
+  <!-- Live Ranked Table -->
+  <section class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Page &amp; Type</th>
+          <th>Score (0-100)</th>
+          <th>4 Buckets<br>(Vis / Comm / Tech / Track)</th>
+          <th>Search &amp; Tech Signals</th>
+          <th>CRM &amp; Pipeline Signals</th>
+          <th>Recommended Action &amp; QA Note</th>
+        </tr>
+      </thead>
+      <tbody id="results-body"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
